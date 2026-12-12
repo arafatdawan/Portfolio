@@ -113,7 +113,7 @@
       radial-gradient(560px 380px at -10% 110%,rgba(27,42,61,.06),transparent 65%),
       linear-gradient(165deg,#fbf9f5 0%,#f4efe5 100%);
     border-bottom:1px solid var(--line);
-    padding:4.5rem 0 4rem;
+    padding:3rem 0 2.5rem;
   }
   .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:3rem;align-items:center}
   .eyebrow{
@@ -124,8 +124,8 @@
   .eyebrow::before{content:"";width:9px;height:9px;border-radius:50%;background:#1f9d55;flex:0 0 auto}
   h1{color:var(--ink);font-weight:800;font-size:clamp(2.6rem,6vw,4rem);line-height:1.05;letter-spacing:-.035em;margin-bottom:.7rem}
   .hero-role{color:var(--bronze-dark);font-size:clamp(1.22rem,3vw,1.55rem);font-weight:700;line-height:1.35;letter-spacing:-.01em;margin-bottom:1.15rem}
-  .hero-intro{font-size:1.1rem;max-width:36rem;margin-bottom:1.9rem}
-  .hero-cta{display:flex;flex-wrap:wrap;gap:.9rem;margin-bottom:1.6rem}
+  .hero-intro{font-size:1.1rem;max-width:36rem;margin-bottom:1.6rem}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.9rem;margin-bottom:1.25rem}
   .btn{
     display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
     min-height:52px;padding:.8rem 1.7rem;border-radius:999px;
@@ -158,7 +158,7 @@
       radial-gradient(640px 300px at 50% -40%,rgba(185,138,68,.10),transparent 70%),
       var(--bg-alt);
     border-bottom:1px solid var(--line);
-    color:var(--ink);padding:2.8rem 0;
+    color:var(--ink);padding:2rem 0;
   }
   .stats-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:1.6rem 1rem;text-align:center}
   .stat-num{display:block;font-size:clamp(1.8rem,4vw,2.5rem);font-weight:800;color:var(--bronze-dark);line-height:1.15;letter-spacing:-.025em}
@@ -293,6 +293,65 @@
   }
   .socials a:hover{border-color:var(--bronze);color:var(--navy);background:#fffaf0}
 
+  /* Gallery — auto-sliding carousel, one full photo at a time, never cropped.
+     To add a photo later: copy one <figure class="gallery-slide"> block in the
+     gallery markup, change the image/caption, and bump data-gallery-index. */
+  .gallery-section{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .gallery-slider{position:relative;max-width:920px;margin:0 auto}
+  .gallery-viewport{
+    overflow:hidden;border:1px solid var(--line);border-radius:var(--radius);
+    background:linear-gradient(180deg,var(--surface-2),#efe8da);box-shadow:var(--shadow);
+    touch-action:pan-y;
+  }
+  .gallery-track{display:flex;transition:transform .55s ease}
+  .gallery-slide{flex:0 0 100%;min-width:0;margin:0;display:flex;flex-direction:column}
+  .gallery-btn{
+    display:flex;align-items:center;justify-content:center;width:100%;height:min(68vh,620px);
+    padding:1rem;border:0;background:transparent;cursor:zoom-in;
+  }
+  .gallery-btn img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:10px}
+  .gallery-slide figcaption{
+    color:var(--muted);font-weight:600;font-size:.95rem;text-align:center;
+    padding:.2rem 3.5rem 1.1rem;min-height:2.6em;
+  }
+  .gallery-nav{
+    position:absolute;top:42%;transform:translateY(-50%);z-index:2;
+    width:48px;height:48px;border-radius:999px;border:1px solid var(--line);
+    background:rgba(255,255,255,.92);color:var(--navy);font-size:1.5rem;line-height:1;
+    cursor:pointer;box-shadow:var(--shadow);
+  }
+  .gallery-nav:hover{background:#fff;border-color:#d8c9aa}
+  .gallery-prev{left:.8rem}
+  .gallery-next{right:.8rem}
+  .gallery-dots{display:flex;justify-content:center;gap:.55rem;margin-top:1rem}
+  .gallery-dot{
+    width:12px;height:12px;border-radius:999px;border:1px solid var(--bronze);
+    background:transparent;padding:0;cursor:pointer;
+  }
+  .gallery-dot[aria-current="true"]{background:var(--bronze)}
+  @media (prefers-reduced-motion:reduce){.gallery-track{transition:none}}
+  .lightbox{
+    border:0;border-radius:20px;padding:1rem;background:var(--surface);color:var(--body);
+    max-width:min(960px,94vw);width:fit-content;margin:auto;box-shadow:0 24px 60px rgba(22,32,46,.35);
+  }
+  .lightbox::backdrop{background:rgba(22,32,46,.82)}
+  .lightbox img{max-width:100%;max-height:76vh;width:auto;height:auto;margin:0 auto;border-radius:12px;object-fit:contain}
+  .lightbox-caption{color:var(--ink);font-weight:650;text-align:center;margin-top:.9rem}
+  .lightbox-controls{display:flex;justify-content:center;gap:.7rem;margin-top:1rem}
+  .lightbox-controls button{
+    border:1px solid var(--navy);background:var(--navy);color:#fff;cursor:pointer;font:inherit;
+    font-weight:700;border-radius:999px;min-width:52px;min-height:48px;padding:.6rem 1.2rem;
+  }
+  .lightbox-controls button:hover{background:var(--navy-hover)}
+  @media (max-width:900px){.gallery-btn{height:min(62vh,540px)}}
+  @media (max-width:520px){
+    .gallery-btn{height:min(58vh,460px);padding:.6rem}
+    .gallery-slide figcaption{padding:.2rem 1rem 1rem}
+    .gallery-nav{width:42px;height:42px}
+    .gallery-prev{left:.4rem}
+    .gallery-next{right:.4rem}
+  }
+
   footer{background:var(--bg-alt);border-top:1px solid var(--line);color:var(--muted);padding:2.2rem 0;text-align:center}
   footer .foot-name{color:var(--ink);font-weight:800;font-size:1.08rem;letter-spacing:-.015em;margin-bottom:.3rem}
   footer a{color:var(--bronze-dark)}
@@ -309,10 +368,10 @@
   @media (min-width:1600px){
     :root{--max:1480px}
     body{font-size:18px}
-    .hero{padding:5.5rem 0 5rem}
+    .hero{padding:3.5rem 0 3rem}
     .hero-photo{width:min(400px,100%)}
     .hero-intro{max-width:40rem}
-    section{padding:5rem 0}
+    section{padding:4.2rem 0}
     .section-intro{max-width:48rem}
     .team-photo{max-width:1100px}
   }
@@ -345,7 +404,7 @@
     .photo-duo{grid-template-columns:1fr}
     .photo-duo .photo-media{flex:none;aspect-ratio:4/3;min-height:0}
     section{padding:3.2rem 0}
-    .hero{padding:2.4rem 0 2.8rem}
+    .hero{padding:2rem 0 2.2rem}
     .cv-box{padding:2rem 1.5rem}
     .brand-name{display:none}
   }
@@ -375,6 +434,7 @@
         <li><a href="#work" data-i18n="nav_work">Work</a></li>
         <li><a href="#expertise" data-i18n="nav_expertise">Expertise</a></li>
         <li><a href="#education" data-i18n="nav_education">Education</a></li>
+        <li><a href="#gallery" data-i18n="nav_gallery">Gallery</a></li>
         <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
       </ul>
     </nav>
@@ -639,6 +699,72 @@
     </div>
   </section>
 
+
+  <!-- Gallery -->
+  <section id="gallery" class="gallery-section">
+    <div class="wrap">
+      <p class="kicker" data-i18n="gallery_kicker">Gallery</p>
+      <h2 data-i18n="gallery_title">Moments from the journey</h2>
+      <p class="section-intro" data-i18n="gallery_intro">A few photos from the newsrooms, events and places behind the work. Tap any photo to see it larger.</p>
+      <!-- Add more photos: copy a figure.gallery-slide block, swap image + caption, bump data-gallery-index. -->
+      <div class="gallery-slider" id="gallerySlider">
+        <div class="gallery-viewport" id="galleryViewport">
+          <div class="gallery-track" id="galleryTrack">
+        <figure class="gallery-slide">
+          <button type="button" class="gallery-btn" data-gallery-index="0">
+            <img src="assets/profile.jpg" alt="Portrait of Arafat Dawan" data-i18n-alt="photo_alt" width="698" height="960" loading="lazy">
+          </button>
+          <figcaption data-i18n="gallery_profile_caption">Studio portrait.</figcaption>
+        </figure>
+        <figure class="gallery-slide">
+          <button type="button" class="gallery-btn" data-gallery-index="1">
+            <img src="assets/youtube-awards.jpg" alt="Arafat Dawan standing in front of a display of YouTube Creator Awards" data-i18n-alt="awards_alt" width="960" height="960" loading="lazy">
+          </button>
+          <figcaption data-i18n="awards_caption">YouTube Creator Awards on display.</figcaption>
+        </figure>
+        <figure class="gallery-slide">
+          <button type="button" class="gallery-btn" data-gallery-index="2">
+            <img src="assets/event.jpg" alt="Arafat Dawan at the Coke Studio Bangla event" data-i18n-alt="event_alt" width="900" height="1601" loading="lazy">
+          </button>
+          <figcaption data-i18n="event_caption">Covering Coke Studio Bangla at BASIS SoftExpo 2023.</figcaption>
+        </figure>
+        <figure class="gallery-slide">
+          <button type="button" class="gallery-btn" data-gallery-index="3">
+            <img src="assets/team.jpg" alt="Arafat Dawan with his digital media team on a rooftop" data-i18n-alt="team_alt" width="1200" height="1018" loading="lazy">
+          </button>
+          <figcaption data-i18n="team_caption">With the digital media team.</figcaption>
+        </figure>
+        <figure class="gallery-slide">
+          <button type="button" class="gallery-btn" data-gallery-index="4">
+            <img src="assets/office.jpg" alt="Arafat Dawan standing in a modern office" data-i18n-alt="office_alt" width="900" height="1200" loading="lazy">
+          </button>
+          <figcaption data-i18n="office_caption">In the office.</figcaption>
+        </figure>
+        <figure class="gallery-slide">
+          <button type="button" class="gallery-btn" data-gallery-index="5">
+            <img src="assets/copenhagen.jpg" alt="Arafat Dawan in front of the University of Copenhagen building" data-i18n-alt="copenhagen_alt" width="1000" height="1000" loading="lazy">
+          </button>
+          <figcaption data-i18n="copenhagen_caption">University of Copenhagen.</figcaption>
+        </figure>
+          </div>
+        </div>
+        <button type="button" class="gallery-nav gallery-prev" id="galleryPrev" data-i18n-aria="gallery_prev" aria-label="Previous photo">&#8249;</button>
+        <button type="button" class="gallery-nav gallery-next" id="galleryNext" data-i18n-aria="gallery_next" aria-label="Next photo">&#8250;</button>
+        <div class="gallery-dots" id="galleryDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <dialog class="lightbox" id="lightbox" data-i18n-aria="gallery_dialog_aria" aria-label="Photo viewer">
+    <img id="lightboxImg" alt="">
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+    <div class="lightbox-controls">
+      <button type="button" id="lightboxPrev" data-i18n-aria="gallery_prev" aria-label="Previous photo">&#8249;</button>
+      <button type="button" id="lightboxClose" data-i18n="gallery_close">Close</button>
+      <button type="button" id="lightboxNext" data-i18n-aria="gallery_next" aria-label="Next photo">&#8250;</button>
+    </div>
+  </dialog>
+
   <!-- CV -->
   <section class="alt" id="cv">
     <div class="wrap">
@@ -716,6 +842,7 @@
       nav_work: "Work",
       nav_expertise: "Expertise",
       nav_education: "Education",
+      nav_gallery: "Gallery",
       nav_contact: "Contact",
       hero_available: "Available for digital projects",
       hero_role: "Digital Media Strategist & Social Media Growth Specialist",
@@ -806,6 +933,15 @@
       lang_native: "Native",
       lang_professional: "Professional",
       lang_a2: "A2 level",
+      gallery_kicker: "Gallery",
+      gallery_title: "Moments from the journey",
+      gallery_intro: "A few photos from the newsrooms, events and places behind the work. Tap any photo to see it larger.",
+      gallery_profile_caption: "Studio portrait.",
+      gallery_enlarge: "Enlarge photo",
+      gallery_dialog_aria: "Photo viewer",
+      gallery_close: "Close",
+      gallery_prev: "Previous photo",
+      gallery_next: "Next photo",
       cv_title: "Curriculum Vitae",
       cv_text: "Want the full picture? View or download my CV for a complete summary of my experience, achievements and skills.",
       cv_view: "View CV",
@@ -834,6 +970,7 @@
       nav_work: "Trabajo",
       nav_expertise: "Especialidades",
       nav_education: "Formación",
+      nav_gallery: "Galería",
       nav_contact: "Contacto",
       hero_available: "Disponible para proyectos digitales",
       hero_role: "Estratega de Medios Digitales y Especialista en Crecimiento en Redes Sociales",
@@ -924,6 +1061,15 @@
       lang_native: "Nativo",
       lang_professional: "Profesional",
       lang_a2: "nivel A2",
+      gallery_kicker: "Galería",
+      gallery_title: "Momentos del camino",
+      gallery_intro: "Algunas fotos de las redacciones, eventos y lugares detrás del trabajo. Toca cualquier foto para verla más grande.",
+      gallery_profile_caption: "Retrato de estudio.",
+      gallery_enlarge: "Ampliar foto",
+      gallery_dialog_aria: "Visor de fotos",
+      gallery_close: "Cerrar",
+      gallery_prev: "Foto anterior",
+      gallery_next: "Foto siguiente",
       cv_title: "Currículum",
       cv_text: "¿Quieres ver el panorama completo? Consulta o descarga mi currículum para ver un resumen completo de mi experiencia, logros y habilidades.",
       cv_view: "Ver currículum",
@@ -951,6 +1097,115 @@
     menuBtn.setAttribute("aria-label", translations[currentLang][open ? "menu_close_aria" : "menu_aria"]);
   }
 
+
+  /* Gallery slider + lightbox. Slides are the figure.gallery-slide blocks;
+     adding a photo in the markup is all it takes — dots/autoplay adapt. */
+  var galleryBtns = document.querySelectorAll(".gallery-btn");
+  var galleryTrack = document.getElementById("galleryTrack");
+  var galleryViewport = document.getElementById("galleryViewport");
+  var galleryDots = document.getElementById("galleryDots");
+  var lightbox = document.getElementById("lightbox");
+  var lightboxImg = document.getElementById("lightboxImg");
+  var lightboxCaption = document.getElementById("lightboxCaption");
+  var galleryIndex = 0;   /* lightbox photo */
+  var slideIndex = 0;     /* carousel slide */
+  var slideTimer = null;
+  var slidePaused = false;
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function galleryCaption(btn){
+    var fig = btn.closest("figure");
+    var cap = fig ? fig.querySelector("figcaption") : null;
+    return cap ? cap.textContent : "";
+  }
+  function updateGalleryLabels(){
+    for (var i = 0; i < galleryBtns.length; i++){
+      galleryBtns[i].setAttribute("aria-label",
+        translations[currentLang].gallery_enlarge + ": " + galleryCaption(galleryBtns[i]));
+      if (galleryDots.children[i]) {
+        galleryDots.children[i].setAttribute("aria-label", galleryCaption(galleryBtns[i]));
+      }
+    }
+    if (lightbox.open) showPhoto(galleryIndex);
+  }
+  function showPhoto(index){
+    galleryIndex = (index + galleryBtns.length) % galleryBtns.length;
+    var img = galleryBtns[galleryIndex].querySelector("img");
+    lightboxImg.src = img.src;
+    lightboxImg.alt = img.alt;
+    lightboxCaption.textContent = galleryCaption(galleryBtns[galleryIndex]);
+  }
+  function goToSlide(index){
+    slideIndex = (index + galleryBtns.length) % galleryBtns.length;
+    galleryTrack.style.transform = "translateX(-" + (slideIndex * 100) + "%)";
+    for (var i = 0; i < galleryDots.children.length; i++){
+      galleryDots.children[i].setAttribute("aria-current", i === slideIndex ? "true" : "false");
+    }
+  }
+  function startAutoplay(){
+    stopAutoplay();
+    if (reduceMotion || slidePaused || galleryBtns.length < 2) return;
+    slideTimer = setInterval(function(){ goToSlide(slideIndex + 1); }, 4000);
+  }
+  function stopAutoplay(){
+    if (slideTimer) { clearInterval(slideTimer); slideTimer = null; }
+  }
+  function pauseAutoplay(){ slidePaused = true; stopAutoplay(); }
+  function resumeAutoplay(){ slidePaused = false; startAutoplay(); }
+
+  for (var d = 0; d < galleryBtns.length; d++){
+    (function(idx){
+      var dot = document.createElement("button");
+      dot.type = "button";
+      dot.className = "gallery-dot";
+      dot.addEventListener("click", function(){ goToSlide(idx); startAutoplay(); });
+      galleryDots.appendChild(dot);
+    })(d);
+  }
+  for (var g = 0; g < galleryBtns.length; g++){
+    (function(btn){
+      btn.addEventListener("click", function(){
+        if (swiped) { swiped = false; return; }
+        showPhoto(parseInt(btn.getAttribute("data-gallery-index"), 10));
+        pauseAutoplay();
+        if (typeof lightbox.showModal === "function" && !lightbox.open) lightbox.showModal();
+        document.getElementById("lightboxClose").focus();
+      });
+    })(galleryBtns[g]);
+  }
+  document.getElementById("galleryPrev").addEventListener("click", function(){ goToSlide(slideIndex - 1); startAutoplay(); });
+  document.getElementById("galleryNext").addEventListener("click", function(){ goToSlide(slideIndex + 1); startAutoplay(); });
+  galleryViewport.addEventListener("mouseenter", pauseAutoplay);
+  galleryViewport.addEventListener("mouseleave", resumeAutoplay);
+  galleryViewport.addEventListener("focusin", pauseAutoplay);
+  galleryViewport.addEventListener("focusout", resumeAutoplay);
+  var touchX = null, swiped = false;
+  galleryViewport.addEventListener("touchstart", function(e){
+    touchX = e.changedTouches[0].clientX; pauseAutoplay();
+  }, {passive: true});
+  galleryViewport.addEventListener("touchend", function(e){
+    if (touchX === null) return;
+    var dx = e.changedTouches[0].clientX - touchX;
+    touchX = null;
+    if (Math.abs(dx) > 40) { swiped = true; goToSlide(slideIndex + (dx < 0 ? 1 : -1)); }
+    resumeAutoplay();
+  }, {passive: true});
+  document.addEventListener("visibilitychange", function(){
+    if (document.hidden) stopAutoplay(); else startAutoplay();
+  });
+  document.getElementById("lightboxClose").addEventListener("click", function(){ lightbox.close(); });
+  document.getElementById("lightboxPrev").addEventListener("click", function(){ showPhoto(galleryIndex - 1); });
+  document.getElementById("lightboxNext").addEventListener("click", function(){ showPhoto(galleryIndex + 1); });
+  lightbox.addEventListener("click", function(e){ if (e.target === lightbox) lightbox.close(); });
+  lightbox.addEventListener("close", resumeAutoplay);
+  lightbox.addEventListener("keydown", function(e){
+    if (e.key === "ArrowLeft") showPhoto(galleryIndex - 1);
+    if (e.key === "ArrowRight") showPhoto(galleryIndex + 1);
+  });
+  goToSlide(0);
+  updateGalleryLabels();
+  startAutoplay();
+
   function applyLanguage(lang){
     if (!translations[lang]) lang = "en";
     currentLang = lang;
@@ -972,9 +1227,10 @@
       var altKey = altNodes[k].getAttribute("data-i18n-alt");
       if (dict[altKey] !== undefined) altNodes[k].setAttribute("alt", dict[altKey]);
     }
-    document.getElementById("btnEn").setAttribute("aria-pressed", lang === "en" ? "true" : "false");
+  document.getElementById("btnEn").setAttribute("aria-pressed", lang === "en" ? "true" : "false");
     document.getElementById("btnEs").setAttribute("aria-pressed", lang === "es" ? "true" : "false");
     setMenu(navLinks.classList.contains("open"));
+    updateGalleryLabels();
     try { localStorage.setItem("arafatdawan-lang", lang); } catch (e) {}
   }
 
