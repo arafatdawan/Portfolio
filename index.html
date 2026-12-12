@@ -1,4746 +1,976 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
-    <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>Arafat Dawan — Digital Media Strategist</title>
-
-    <meta name="description"
-          content="Arafat Dawan — Digital Media Strategist, Social Media Growth Specialist and Technology-Driven Storyteller based in Madrid, Spain.">
-
-    <meta name="author"
-          content="Arafat Dawan">
-
-    <meta name="theme-color"
-          content="#050505">
-
-    <link rel="canonical"
-          href="https://arafatdawan.info.bd">
-
-    <!-- =====================================================
-         GOOGLE FONTS
-    ====================================================== -->
-
-    <link rel="preconnect"
-          href="https://fonts.googleapis.com">
-
-    <link rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
-          rel="stylesheet">
-
-
-    <!-- =====================================================
-         FONT AWESOME
-    ====================================================== -->
-
-    <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#faf8f4">
+<title>Arafat Dawan — Digital Media Strategist</title>
+<meta name="description" content="Arafat Dawan is a Digital Media Strategist and social media growth specialist based in Madrid, Spain, with 5+ years of experience growing audiences across YouTube, Facebook, Instagram and TikTok.">
+<link rel="canonical" href="https://arafatdawan.info.bd/">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Arafat Dawan — Digital Media Strategist">
+<meta property="og:description" content="Digital Media Strategist and social media growth specialist based in Madrid, Spain. 25M+ YouTube audience, 18M+ Facebook audience, 178M Instagram views.">
+<meta property="og:url" content="https://arafatdawan.info.bd/">
+<meta property="og:image" content="https://arafatdawan.info.bd/assets/profile.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Arafat Dawan — Digital Media Strategist">
+<meta name="twitter:description" content="Digital Media Strategist and social media growth specialist based in Madrid, Spain, available for digital projects.">
 <style>
-
-/* =========================================================
-   VARIABLES
-========================================================= */
-
-:root {
-
-    --bg: #050505;
-
-    --surface: #0b0b0b;
-
-    --surface-2: #101010;
-
-    --white: #f5f5f5;
-
-    --muted: #888;
-
-    --dark-muted: #555;
-
-    --border: rgba(255,255,255,.10);
-
-    --max-width: 1280px;
-
-}
-
-
-/* =========================================================
-   RESET
-========================================================= */
-
-* {
-
-    margin: 0;
-
-    padding: 0;
-
-    box-sizing: border-box;
-
-}
-
-
-html {
-
-    scroll-behavior: smooth;
-
-}
-
-
-body {
-
-    background: var(--bg);
-
-    color: var(--white);
-
-    font-family: "DM Sans", sans-serif;
-
-    line-height: 1.6;
-
-    overflow-x: hidden;
-
-}
-
-
-a {
-
-    color: inherit;
-
-    text-decoration: none;
-
-}
-
-
-button {
-
-    font-family: inherit;
-
-}
-
-
-::selection {
-
-    background: white;
-
-    color: black;
-
-}
-
-
-/* =========================================================
-   NOISE
-========================================================= */
-
-body::before {
-
-    content: "";
-
-    position: fixed;
-
-    inset: 0;
-
-    pointer-events: none;
-
-    z-index: 9999;
-
-    opacity: .025;
-
-    background-image:
-        url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-
-}
-
-
-/* =========================================================
-   CURSOR
-========================================================= */
-
-.cursor {
-
-    position: fixed;
-
-    width: 9px;
-
-    height: 9px;
-
-    border-radius: 50%;
-
-    background: white;
-
-    pointer-events: none;
-
-    z-index: 10000;
-
-    transform: translate(-50%, -50%);
-
-    mix-blend-mode: difference;
-
-}
-
-
-@media(max-width: 900px) {
-
-    .cursor {
-
-        display: none;
-
-    }
-
-}
-
-
-/* =========================================================
-   NAVBAR
-========================================================= */
-
-nav {
-
-    position: fixed;
-
-    top: 0;
-
-    left: 0;
-
-    width: 100%;
-
-    z-index: 1000;
-
-    padding: 22px 30px;
-
-    transition: .4s ease;
-
-}
-
-
-nav.scrolled {
-
-    background: rgba(5,5,5,.82);
-
-    backdrop-filter: blur(20px);
-
-    border-bottom: 1px solid var(--border);
-
-}
-
-
-.nav-inner {
-
-    max-width: var(--max-width);
-
-    margin: auto;
-
-    display: flex;
-
-    align-items: center;
-
-    justify-content: space-between;
-
-}
-
-
-.logo {
-
-    font-family: "Space Grotesk";
-
-    font-size: 18px;
-
-    font-weight: 700;
-
-    letter-spacing: -.8px;
-
-    white-space: nowrap;
-
-}
-
-
-.logo span {
-
-    color: #777;
-
-}
-
-
-.nav-links {
-
-    display: flex;
-
-    align-items: center;
-
-    gap: 28px;
-
-}
-
-
-.nav-links a {
-
-    color: #888;
-
-    font-size: 12px;
-
-    transition: .3s;
-
-}
-
-
-.nav-links a:hover {
-
-    color: white;
-
-}
-
-
-.nav-contact {
-
-    border: 1px solid var(--border);
-
-    padding: 8px 15px;
-
-    border-radius: 100px;
-
-    color: white !important;
-
-}
-
-
-.nav-contact:hover {
-
-    background: white;
-
-    color: black !important;
-
-}
-
-
-/* =========================================================
-   LANGUAGE SWITCHER
-========================================================= */
-
-.language-switcher {
-
-    display: flex;
-
-    align-items: center;
-
-    gap: 6px;
-
-    margin-left: 4px;
-
-    font-size: 11px;
-
-}
-
-
-.language-switcher span {
-
-    color: #444;
-
-}
-
-
-.lang-btn {
-
-    border: 0;
-
-    background: transparent;
-
-    color: #555;
-
-    cursor: pointer;
-
-    font-size: 11px;
-
-    padding: 3px;
-
-    transition: .3s;
-
-}
-
-
-.lang-btn:hover {
-
-    color: white;
-
-}
-
-
-.lang-btn.active {
-
-    color: white;
-
-}
-
-
-/* =========================================================
-   MOBILE MENU BUTTON
-========================================================= */
-
-.menu-btn {
-
-    display: none;
-
-    background: none;
-
-    border: 0;
-
-    color: white;
-
-    font-size: 21px;
-
-    cursor: pointer;
-
-}
-
-
-/* =========================================================
-   HERO
-========================================================= */
-
-.hero {
-
-    min-height: 100vh;
-
-    display: flex;
-
-    align-items: center;
-
-    position: relative;
-
-    padding: 150px 30px 100px;
-
-}
-
-
-.hero-inner {
-
-    width: 100%;
-
-    max-width: var(--max-width);
-
-    margin: auto;
-
-}
-
-
-.location {
-
-    display: inline-flex;
-
-    align-items: center;
-
-    gap: 10px;
-
-    padding: 8px 14px;
-
-    border: 1px solid var(--border);
-
-    border-radius: 100px;
-
-    color: #888;
-
-    font-size: 11px;
-
-    margin-bottom: 35px;
-
-}
-
-
-.hero h1 {
-
-    max-width: 1100px;
-
-    font-family: "Space Grotesk";
-
-    font-size: clamp(60px, 9vw, 135px);
-
-    line-height: .86;
-
-    letter-spacing: -7px;
-
-    font-weight: 600;
-
-}
-
-
-.outline {
-
-    color: transparent;
-
-    -webkit-text-stroke: 1px rgba(255,255,255,.6);
-
-}
-
-
-.hero-sub {
-
-    max-width: 670px;
-
-    margin-top: 55px;
-
-    color: #888;
-
-    font-size: 18px;
-
-}
-
-
-.hero-sub strong {
-
-    color: white;
-
-}
-
-
-.hero-buttons {
-
-    display: flex;
-
-    flex-wrap: wrap;
-
-    gap: 10px;
-
-    margin-top: 30px;
-
-}
-
-
-.btn {
-
-    display: inline-flex;
-
-    align-items: center;
-
-    gap: 10px;
-
-    padding: 13px 20px;
-
-    border: 1px solid var(--border);
-
-    border-radius: 100px;
-
-    font-size: 12px;
-
-    transition: .3s;
-
-}
-
-
-.btn-primary {
-
-    background: white;
-
-    color: black;
-
-    border-color: white;
-
-}
-
-
-.btn-primary:hover {
-
-    transform: translateY(-3px);
-
-}
-
-
-.btn:hover {
-
-    background: #111;
-
-}
-
-
-.btn-primary:hover {
-
-    background: white;
-
-}
-
-
-.scroll {
-
-    position: absolute;
-
-    left: 30px;
-
-    bottom: 30px;
-
-    color: #444;
-
-    font-size: 9px;
-
-    text-transform: uppercase;
-
-    letter-spacing: 2px;
-
-}
-
-
-/* =========================================================
-   STATS
-========================================================= */
-
-.stats {
-
-    padding: 0 30px 120px;
-
-}
-
-
-.stats-grid {
-
-    max-width: var(--max-width);
-
-    margin: auto;
-
-    display: grid;
-
-    grid-template-columns: repeat(4,1fr);
-
-    border-top: 1px solid var(--border);
-
-    border-bottom: 1px solid var(--border);
-
-}
-
-
-.stat {
-
-    padding: 40px 25px;
-
-    border-right: 1px solid var(--border);
-
-}
-
-
-.stat:last-child {
-
-    border-right: none;
-
-}
-
-
-.stat-number {
-
-    font-family: "Space Grotesk";
-
-    font-size: clamp(38px,5vw,65px);
-
-    line-height: 1;
-
-    letter-spacing: -4px;
-
-}
-
-
-.stat-label {
-
-    margin-top: 10px;
-
-    color: #666;
-
-    font-size: 11px;
-
-}
-
-
-/* =========================================================
-   SECTIONS
-========================================================= */
-
-section {
-
-    padding: 130px 30px;
-
-}
-
-
-.container {
-
-    max-width: var(--max-width);
-
-    margin: auto;
-
-}
-
-
-.section-label {
-
-    margin-bottom: 25px;
-
-    color: #555;
-
-    font-size: 10px;
-
-    letter-spacing: 2px;
-
-    text-transform: uppercase;
-
-}
-
-
-.section-title {
-
-    max-width: 950px;
-
-    font-family: "Space Grotesk";
-
-    font-size: clamp(45px,6vw,82px);
-
-    line-height: .94;
-
-    letter-spacing: -4px;
-
-}
-
-
-.section-title span {
-
-    color: #555;
-
-}
-
-
-/* =========================================================
-   ABOUT
-========================================================= */
-
-.about-grid {
-
-    display: grid;
-
-    grid-template-columns: 1.1fr .9fr;
-
-    gap: 90px;
-
-    margin-top: 75px;
-
-}
-
-
-.about-text {
-
-    max-width: 650px;
-
-    color: #888;
-
-    font-size: 17px;
-
-}
-
-
-.about-text p + p {
-
-    margin-top: 25px;
-
-}
-
-
-.about-text strong {
-
-    color: white;
-
-}
-
-
-.about-list {
-
-    border-top: 1px solid var(--border);
-
-}
-
-
-.about-item {
-
-    display: flex;
-
-    align-items: center;
-
-    justify-content: space-between;
-
-    gap: 20px;
-
-    padding: 18px 0;
-
-    border-bottom: 1px solid var(--border);
-
-    color: #666;
-
-    font-size: 12px;
-
-}
-
-
-.about-item span:last-child {
-
-    color: white;
-
-    text-align: right;
-
-}
-
-
-/* =========================================================
-   EXPERIENCE
-========================================================= */
-
-.experience {
-
-    background: var(--surface);
-
-}
-
-
-.timeline {
-
-    margin-top: 75px;
-
-    border-top: 1px solid var(--border);
-
-}
-
-
-.job {
-
-    display: grid;
-
-    grid-template-columns: 170px 1fr 150px;
-
-    gap: 40px;
-
-    padding: 50px 0;
-
-    border-bottom: 1px solid var(--border);
-
-    transition: .4s;
-
-}
-
-
-.job:hover {
-
-    background: rgba(255,255,255,.015);
-
-    padding-left: 20px;
-
-    padding-right: 20px;
-
-}
-
-
-.job-year {
-
-    color: #666;
-
-    font-size: 11px;
-
-}
-
-
-.job-title {
-
-    font-family: "Space Grotesk";
-
-    font-size: 34px;
-
-    letter-spacing: -1.5px;
-
-}
-
-
-.job-company {
-
-    color: #666;
-
-    margin-top: 5px;
-
-}
-
-
-.job-description {
-
-    max-width: 700px;
-
-    color: #888;
-
-    margin-top: 25px;
-
-    font-size: 14px;
-
-}
-
-
-.job-tags {
-
-    display: flex;
-
-    flex-wrap: wrap;
-
-    gap: 7px;
-
-    margin-top: 25px;
-
-}
-
-
-.tag {
-
-    padding: 6px 10px;
-
-    border: 1px solid var(--border);
-
-    border-radius: 100px;
-
-    color: #888;
-
-    font-size: 9px;
-
-}
-
-
-.job-type {
-
-    text-align: right;
-
-    color: #555;
-
-    font-size: 10px;
-
-}
-
-
-/* =========================================================
-   ACHIEVEMENTS
-========================================================= */
-
-.achievement-grid {
-
-    display: grid;
-
-    grid-template-columns: repeat(3,1fr);
-
-    gap: 15px;
-
-    margin-top: 75px;
-
-}
-
-
-.achievement {
-
-    min-height: 310px;
-
-    padding: 30px;
-
-    border: 1px solid var(--border);
-
-    display: flex;
-
-    flex-direction: column;
-
-    justify-content: space-between;
-
-    transition: .4s;
-
-}
-
-
-.achievement:hover {
-
-    background: #101010;
-
-    transform: translateY(-7px);
-
-}
-
-
-.achievement-number {
-
-    font-family: "Space Grotesk";
-
-    font-size: 55px;
-
-    line-height: 1;
-
-    letter-spacing: -4px;
-
-}
-
-
-.achievement h3 {
-
-    font-family: "Space Grotesk";
-
-    font-size: 19px;
-
-}
-
-
-.achievement p {
-
-    color: #666;
-
-    font-size: 12px;
-
-    margin-top: 8px;
-
-}
-
-
-/* =========================================================
-   CASE STUDIES
-========================================================= */
-
-.cases {
-
-    background: var(--surface);
-
-}
-
-
-.case-grid {
-
-    display: grid;
-
-    grid-template-columns: 1fr 1fr;
-
-    gap: 18px;
-
-    margin-top: 75px;
-
-}
-
-
-.case {
-
-    min-height: 510px;
-
-    padding: 35px;
-
-    border: 1px solid var(--border);
-
-    position: relative;
-
-    overflow: hidden;
-
-    display: flex;
-
-    flex-direction: column;
-
-    justify-content: flex-end;
-
+  :root{
+    color-scheme:light;
+    --bg:#faf8f4;
+    --bg-alt:#f1ede4;
+    --surface:#ffffff;
+    --surface-2:#f7f3ea;
+    --ink:#16202e;
+    --body:#3d4756;
+    --muted:#5b6675;
+    --navy:#1b2a3d;
+    --navy-hover:#263d57;
+    --bronze:#b98a44;
+    --bronze-dark:#8a6428;
+    --bronze-deep:#7c5a20;
+    --bronze-soft:#f4ecdc;
+    --line:#e3ddd0;
+    --line-strong:#cdbd9f;
+    --radius:16px;
+    --shadow:0 14px 36px rgba(22,32,46,.10);
+    --max:1120px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:84px}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{transition:none!important;animation:none!important}
+  }
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    background:var(--bg);
+    color:var(--body);
+    line-height:1.65;
+    font-size:17px;
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{background:var(--navy);color:#fff}
+  img{max-width:100%;display:block}
+  a{color:var(--bronze-dark)}
+  a:focus-visible,button:focus-visible{
+    outline:3px solid var(--bronze-dark);
+    outline-offset:3px;
+    border-radius:6px;
+  }
+  .skip-link{
+    position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;
+    padding:.7rem 1.1rem;z-index:200;border-radius:0 0 10px 0;font-weight:700;
+  }
+  .skip-link:focus{left:0;color:#fff}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 1.25rem}
+
+  /* ---------- Header / nav ---------- */
+  header{
+    position:sticky;top:0;z-index:100;
+    background:rgba(250,248,244,.90);
+    -webkit-backdrop-filter:blur(14px);
+    backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+  .brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:var(--ink);font-weight:800;font-size:1.12rem;letter-spacing:-.02em}
+  .brand-mark{
+    width:40px;height:40px;border-radius:11px;flex:0 0 auto;
+    background:var(--navy);
+    border:1px solid var(--navy);
+    color:#fff;display:flex;align-items:center;justify-content:center;
+    font-weight:800;letter-spacing:.03em;font-size:.92rem;
+  }
+  .nav-links{display:flex;align-items:center;gap:1.6rem;list-style:none}
+  .nav-links a{
+    color:var(--ink);text-decoration:none;font-weight:600;font-size:.98rem;
+    padding:.45rem .1rem;border-bottom:2px solid transparent;
+  }
+  .nav-links a:hover{color:var(--bronze-dark);border-bottom-color:var(--bronze)}
+  .nav-actions{display:flex;align-items:center;gap:.8rem}
+  .lang-toggle{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--surface)}
+  .lang-toggle button{
+    border:0;background:transparent;cursor:pointer;font:inherit;font-weight:700;font-size:.88rem;
+    padding:.5rem .85rem;color:var(--muted);min-height:40px;
+  }
+  .lang-toggle button[aria-pressed="true"]{background:var(--navy);color:#fff}
+  .menu-btn{
+    display:none;border:1px solid var(--line);background:var(--surface);border-radius:10px;cursor:pointer;
+    width:46px;height:44px;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+  }
+  .menu-btn span{display:block;width:22px;height:2px;background:var(--ink);border-radius:2px}
+
+  /* ---------- Hero ---------- */
+  .hero{
     background:
-        radial-gradient(
-            circle at 80% 20%,
-            rgba(255,255,255,.08),
-            transparent 30%
-        );
-
-}
-
-
-.case::before {
-
-    content: "";
-
-    position: absolute;
-
-    width: 280px;
-
-    height: 280px;
-
-    top: 65px;
-
-    right: 65px;
-
-    border: 1px solid rgba(255,255,255,.06);
-
-    border-radius: 50%;
-
-}
-
-
-.case-number {
-
-    position: absolute;
-
-    top: 30px;
-
-    left: 30px;
-
-    color: #555;
-
-    font-size: 9px;
-
-    letter-spacing: 2px;
-
-}
-
-
-.case h3 {
-
-    position: relative;
-
-    font-family: "Space Grotesk";
-
-    font-size: 42px;
-
-    letter-spacing: -2px;
-
-}
-
-
-.case p {
-
-    position: relative;
-
-    max-width: 530px;
-
-    color: #777;
-
-    margin-top: 12px;
-
-    font-size: 14px;
-
-}
-
-
-.case-result {
-
-    position: relative;
-
-    margin-top: 25px;
-
-    font-family: "Space Grotesk";
-
-    font-size: 20px;
-
-}
-
-
-/* =========================================================
-   EXPERTISE
-========================================================= */
-
-.skills {
-
-    display: grid;
-
-    grid-template-columns: 1fr 1fr;
-
-    column-gap: 80px;
-
-    margin-top: 70px;
-
-}
-
-
-.skill {
-
-    padding: 22px 0;
-
-    border-bottom: 1px solid var(--border);
-
-}
-
-
-.skill-top {
-
-    display: flex;
-
-    align-items: center;
-
-    justify-content: space-between;
-
-    margin-bottom: 12px;
-
-}
-
-
-.skill-name {
-
-    font-size: 13px;
-
-}
-
-
-.skill-percent {
-
-    color: #555;
-
-    font-size: 9px;
-
-}
-
-
-.skill-bar {
-
-    height: 2px;
-
-    background: #1c1c1c;
-
-}
-
-
-.skill-progress {
-
-    width: 0;
-
-    height: 100%;
-
-    background: white;
-
-    transition: width 1.5s cubic-bezier(.16,1,.3,1);
-
-}
-
-
-/* =========================================================
-   EDUCATION
-========================================================= */
-
-.education {
-
-    background: var(--surface);
-
-}
-
-
-.education-grid {
-
-    display: grid;
-
-    grid-template-columns: 1fr 1fr;
-
-    gap: 18px;
-
-    margin-top: 70px;
-
-}
-
-
-.education-card {
-
-    min-height: 300px;
-
-    padding: 40px;
-
-    border: 1px solid var(--border);
-
-    display: flex;
-
-    flex-direction: column;
-
-    justify-content: space-between;
-
-}
-
-
-.degree {
-
-    font-family: "Space Grotesk";
-
-    font-size: 31px;
-
-    letter-spacing: -1px;
-
-}
-
-
-.school {
-
-    color: #777;
-
-    margin-top: 8px;
-
-}
-
-
-.education-description {
-
-    color: #777;
-
-    font-size: 12px;
-
-}
-
-
-/* =========================================================
-   CV
-========================================================= */
-
-.cv-section {
-
-    text-align: center;
-
-}
-
-
-.cv-box {
-
-    max-width: 800px;
-
-    margin: 70px auto 0;
-
-    padding: 60px 40px;
-
-    border: 1px solid var(--border);
-
-}
-
-
-.cv-box h3 {
-
-    font-family: "Space Grotesk";
-
-    font-size: 38px;
-
-    letter-spacing: -1px;
-
-}
-
-
-.cv-box p {
-
-    max-width: 600px;
-
-    margin: 15px auto 30px;
-
-    color: #777;
-
-    font-size: 14px;
-
-}
-
-
-/* =========================================================
-   CONTACT
-========================================================= */
-
-.contact {
-
-    min-height: 85vh;
-
-    display: flex;
-
-    align-items: center;
-
-}
-
-
-.contact-title {
-
-    font-family: "Space Grotesk";
-
-    font-size: clamp(65px,10vw,145px);
-
-    line-height: .82;
-
-    letter-spacing: -7px;
-
-}
-
-
-.contact-title span {
-
-    color: #555;
-
-}
-
-
-.contact-bottom {
-
-    display: flex;
-
-    align-items: flex-end;
-
-    justify-content: space-between;
-
-    gap: 40px;
-
-    margin-top: 70px;
-
-}
-
-
-.contact-info {
-
-    display: flex;
-
-    flex-direction: column;
-
-    gap: 10px;
-
-}
-
-
-.contact-email {
-
-    font-size: 20px;
-
-}
-
-
-.contact-location {
-
-    color: #555;
-
-    font-size: 12px;
-
-}
-
-
-.socials {
-
-    display: flex;
-
-    gap: 9px;
-
-}
-
-
-.social {
-
-    width: 45px;
-
-    height: 45px;
-
-    display: grid;
-
-    place-items: center;
-
-    border: 1px solid var(--border);
-
-    border-radius: 50%;
-
-    color: #888;
-
-    transition: .3s;
-
-}
-
-
-.social:hover {
-
-    background: white;
-
-    color: black;
-
-    transform: translateY(-4px);
-
-}
-
-
-/* =========================================================
-   FOOTER
-========================================================= */
-
-footer {
-
-    padding: 28px 30px;
-
-    border-top: 1px solid var(--border);
-
-    color: #444;
-
-    font-size: 10px;
-
-}
-
-
-.footer-inner {
-
-    max-width: var(--max-width);
-
-    margin: auto;
-
-    display: flex;
-
-    align-items: center;
-
-    justify-content: space-between;
-
-}
-
-
-/* =========================================================
-   REVEAL ANIMATION
-========================================================= */
-
-.reveal {
-
-    opacity: 0;
-
-    transform: translateY(35px);
-
-    transition:
-        opacity .9s ease,
-        transform .9s cubic-bezier(.16,1,.3,1);
-
-}
-
-
-.reveal.active {
-
-    opacity: 1;
-
-    transform: translateY(0);
-
-}
-
-
-/* =========================================================
-   RESPONSIVE
-========================================================= */
-
-@media(max-width: 900px) {
-
-    nav {
-
-        padding: 18px 20px;
-
+      radial-gradient(720px 420px at 85% -10%,rgba(185,138,68,.13),transparent 65%),
+      radial-gradient(560px 380px at -10% 110%,rgba(27,42,61,.06),transparent 65%),
+      linear-gradient(165deg,#fbf9f5 0%,#f4efe5 100%);
+    border-bottom:1px solid var(--line);
+    padding:4.5rem 0 4rem;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:3rem;align-items:center}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.55rem;background:#fff;border:1px solid var(--line);
+    color:var(--navy);font-weight:750;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;
+    padding:.45rem .95rem;border-radius:999px;margin-bottom:1.4rem;
+  }
+  .eyebrow::before{content:"";width:9px;height:9px;border-radius:50%;background:#1f9d55;flex:0 0 auto}
+  h1{color:var(--ink);font-weight:800;font-size:clamp(2.6rem,6vw,4rem);line-height:1.05;letter-spacing:-.035em;margin-bottom:.7rem}
+  .hero-role{color:var(--bronze-dark);font-size:clamp(1.22rem,3vw,1.55rem);font-weight:700;line-height:1.35;letter-spacing:-.01em;margin-bottom:1.15rem}
+  .hero-intro{font-size:1.1rem;max-width:36rem;margin-bottom:1.9rem}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.9rem;margin-bottom:1.6rem}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+    min-height:52px;padding:.8rem 1.7rem;border-radius:999px;
+    font-weight:700;font-size:1rem;letter-spacing:.01em;text-decoration:none;cursor:pointer;border:1px solid transparent;
+    transition:background .15s ease,border-color .15s ease,color .15s ease;
+  }
+  .btn-primary{background:var(--navy);color:#fff}
+  .btn-primary:hover{background:var(--navy-hover)}
+  .btn-outline{background:rgba(255,255,255,.75);color:var(--navy);border-color:#c9d1dc}
+  .btn-outline:hover{border-color:var(--bronze);color:var(--navy);background:#fff}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:.6rem 1.6rem;color:var(--muted);font-weight:600;font-size:.97rem}
+  .hero-meta a{color:var(--bronze-dark);text-decoration:underline;text-underline-offset:3px}
+  .hero-meta a:hover{color:var(--navy)}
+  .hero-photo{justify-self:center;width:min(340px,100%)}
+  .photo-frame{
+    position:relative;aspect-ratio:4/5;border-radius:24px;overflow:hidden;
+    background:linear-gradient(150deg,#f3ecdd,#e9e2d4);
+    box-shadow:var(--shadow);
+    border:1px solid #e0d7c6;
+  }
+  .photo-monogram{
+    position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+    color:var(--navy);font-size:5.5rem;font-weight:800;letter-spacing:-.03em;
+  }
+  .photo-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+  /* ---------- Stats ---------- */
+  .stats{
+    background:
+      radial-gradient(640px 300px at 50% -40%,rgba(185,138,68,.10),transparent 70%),
+      var(--bg-alt);
+    border-bottom:1px solid var(--line);
+    color:var(--ink);padding:2.8rem 0;
+  }
+  .stats-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:1.6rem 1rem;text-align:center}
+  .stat-num{display:block;font-size:clamp(1.8rem,4vw,2.5rem);font-weight:800;color:var(--bronze-dark);line-height:1.15;letter-spacing:-.025em}
+  .stat-label{display:block;color:#4b5768;font-weight:650;font-size:.93rem;margin-top:.35rem;line-height:1.45}
+
+  /* ---------- Sections ---------- */
+  section{padding:4.2rem 0}
+  section.alt{background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .kicker{
+    display:flex;align-items:center;gap:.75rem;
+    color:var(--bronze-dark);font-weight:700;letter-spacing:.24em;text-transform:uppercase;
+    font-size:.8rem;margin-bottom:.7rem;
+  }
+  .kicker::before{content:"";width:30px;height:1px;background:var(--bronze);flex:0 0 auto}
+  h2{color:var(--ink);font-weight:800;font-size:clamp(1.9rem,4vw,2.55rem);line-height:1.15;letter-spacing:-.028em;margin-bottom:1rem}
+  .section-intro{max-width:44rem;font-size:1.06rem;margin-bottom:2.4rem}
+  .about-text{max-width:48rem;font-size:1.08rem}
+  .about-text p + p{margin-top:1rem}
+
+  /* Photos */
+  .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
+  .about-grid .about-text{max-width:none}
+  figure.photo{margin:0}
+  .photo-media{
+    border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+    border:1px solid var(--line);background:var(--surface);
+  }
+  .photo-media img{width:100%;height:100%;object-fit:cover}
+  figure.photo figcaption{
+    color:var(--muted);font-weight:600;font-size:.93rem;text-align:center;margin-top:.75rem;
+  }
+  .about-photo .photo-media{aspect-ratio:4/5}
+  .about-photo .photo-media img{object-position:center 20%}
+  .team-photo{max-width:900px;margin:2.4rem auto 0}
+  .team-photo .photo-media img{height:auto}
+  .photo-duo{display:grid;grid-template-columns:1.35fr 1fr;gap:1.4rem;margin-top:1.4rem;align-items:stretch}
+  .photo-duo figure{display:flex;flex-direction:column}
+  .photo-duo .photo-media{flex:1 1 auto;min-height:360px}
+  .awards-photo .photo-media img{object-position:center 35%}
+  .event-photo .photo-media img{object-position:center 18%}
+  .edu-photo{margin-top:1.6rem}
+  .edu-photo .photo-media{aspect-ratio:1/1}
+  .edu-photo .photo-media img{object-position:center 40%}
+
+  /* Experience */
+  .timeline{display:grid;gap:1.4rem}
+  .job{
+    background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--bronze);border-radius:var(--radius);
+    padding:1.8rem;box-shadow:var(--shadow);
+    display:grid;grid-template-columns:190px 1fr;gap:1.8rem;
+  }
+  .job-period{color:var(--bronze-dark);font-weight:800;font-size:1rem;letter-spacing:.01em}
+  .job h3{color:var(--ink);font-size:1.32rem;font-weight:800;line-height:1.3;letter-spacing:-.015em}
+  .job-role{color:var(--muted);font-weight:700;margin-bottom:.8rem}
+  .job ul{padding-left:1.25rem;display:grid;gap:.45rem}
+  .job li::marker{color:var(--bronze)}
+
+  /* Cards */
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.8rem;
+    box-shadow:var(--shadow);transition:border-color .15s ease,transform .15s ease;
+  }
+  .card:hover{border-color:#d8c9aa;transform:translateY(-2px)}
+  .card h3{color:var(--ink);font-size:1.28rem;font-weight:800;margin-bottom:.6rem;line-height:1.3;letter-spacing:-.015em}
+  .card .card-tag{
+    display:inline-block;background:var(--bronze-soft);border:1px solid #e2d2b2;color:var(--bronze-deep);
+    font-weight:700;font-size:.83rem;letter-spacing:.06em;text-transform:uppercase;
+    padding:.3rem .8rem;border-radius:999px;margin-bottom:.9rem;
+  }
+  .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .skill{
+    background:var(--surface);border:1px solid var(--line);border-top:2px solid var(--bronze);
+    border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow);
+    transition:border-color .15s ease,transform .15s ease;
+  }
+  .skill:hover{border-color:#d8c9aa;border-top-color:var(--bronze);transform:translateY(-2px)}
+  .skill h3{color:var(--ink);font-size:1.16rem;font-weight:800;line-height:1.35;letter-spacing:-.01em;margin-bottom:.55rem}
+
+  /* Education & languages */
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+  .edu-item{padding:1.3rem 0;border-bottom:1px solid var(--line)}
+  .edu-item:first-of-type{padding-top:.2rem}
+  .edu-item h3{color:var(--ink);font-size:1.18rem;font-weight:800;line-height:1.4;letter-spacing:-.01em}
+  .edu-item p{color:var(--muted);font-weight:600}
+  .lang-list{list-style:none;display:grid;gap:.9rem;margin-top:.4rem}
+  .lang-list li{
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+    background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1rem 1.25rem;
+    color:var(--ink);font-weight:700;
+  }
+  .lang-level{
+    background:var(--bronze-soft);border:1px solid #e2d2b2;color:var(--bronze-deep);
+    font-size:.85rem;font-weight:700;letter-spacing:.04em;
+    padding:.3rem .85rem;border-radius:999px;white-space:nowrap;
+  }
+
+  /* CV */
+  .cv-box{
+    background:
+      radial-gradient(560px 320px at 90% -20%,rgba(185,138,68,.12),transparent 65%),
+      linear-gradient(140deg,#ffffff,#f7f1e6);
+    border:1px solid #e0d2b8;
+    color:var(--ink);border-radius:24px;box-shadow:var(--shadow);
+    padding:2.8rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:2rem;
+  }
+  .cv-box h2{color:var(--ink);margin-bottom:.6rem}
+  .cv-box p{color:var(--body);max-width:32rem}
+  .cv-actions{display:flex;flex-wrap:wrap;gap:.9rem}
+  .btn-light{background:var(--navy);color:#fff}
+  .btn-light:hover{background:var(--navy-hover)}
+  .btn-ghost{background:rgba(255,255,255,.75);color:var(--navy);border-color:#c9d1dc}
+  .btn-ghost:hover{border-color:var(--bronze);color:var(--navy);background:#fff}
+
+  /* Contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+  .contact-list{list-style:none;display:grid;gap:1.15rem}
+  .contact-list .label{
+    display:block;color:var(--bronze-dark);font-weight:700;font-size:.8rem;
+    letter-spacing:.2em;text-transform:uppercase;margin-bottom:.15rem;
+  }
+  .contact-list a,.contact-list .value{color:var(--ink);font-weight:700;font-size:1.12rem;text-decoration:none;word-break:break-word}
+  .contact-list a:hover{color:var(--bronze-dark);text-decoration:underline}
+  .contact-actions{display:grid;gap:1rem}
+  .btn-whatsapp{background:#0e7c42;color:#fff}
+  .btn-whatsapp:hover{background:#0a6334}
+  .socials{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:.4rem}
+  .socials a{
+    display:inline-flex;align-items:center;min-height:48px;padding:.65rem 1.3rem;border-radius:999px;
+    background:var(--surface);border:1px solid var(--line);color:var(--ink);
+    font-weight:700;text-decoration:none;
+  }
+  .socials a:hover{border-color:var(--bronze);color:var(--navy);background:#fffaf0}
+
+  footer{background:var(--bg-alt);border-top:1px solid var(--line);color:var(--muted);padding:2.2rem 0;text-align:center}
+  footer .foot-name{color:var(--ink);font-weight:800;font-size:1.08rem;letter-spacing:-.015em;margin-bottom:.3rem}
+  footer a{color:var(--bronze-dark)}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr;gap:2.4rem}
+    .hero-photo{width:min(230px,62vw)}
+    .stats-grid{grid-template-columns:repeat(3,1fr)}
+    .skills{grid-template-columns:repeat(2,1fr)}
+    .two-col,.contact-grid{grid-template-columns:1fr;gap:2.4rem}
+    .job{grid-template-columns:1fr;gap:.7rem}
+    .about-grid{grid-template-columns:1fr;gap:2rem}
+    .about-photo{max-width:420px;width:100%;margin:0 auto}
+  }
+  @media (max-width:720px){
+    .menu-btn{display:flex}
+    .nav-links{
+      display:none;position:absolute;top:100%;left:0;right:0;
+      background:var(--surface);border-bottom:1px solid var(--line);
+      flex-direction:column;align-items:stretch;gap:0;padding:.6rem 1.25rem 1rem;
+      box-shadow:var(--shadow);
     }
-
-
-    .menu-btn {
-
-        display: block;
-
-    }
-
-
-    .nav-links {
-
-        position: fixed;
-
-        top: 70px;
-
-        left: 20px;
-
-        right: 20px;
-
-        display: none;
-
-        flex-direction: column;
-
-        align-items: flex-start;
-
-        gap: 20px;
-
-        padding: 25px;
-
-        background: #101010;
-
-        border: 1px solid var(--border);
-
-        border-radius: 12px;
-
-    }
-
-
-    .nav-links.active {
-
-        display: flex;
-
-    }
-
-
-    .language-switcher {
-
-        margin-left: 0;
-
-        margin-top: 5px;
-
-    }
-
-
-    .hero {
-
-        padding-left: 20px;
-
-        padding-right: 20px;
-
-    }
-
-
-    .hero h1 {
-
-        letter-spacing: -4px;
-
-    }
-
-
-    section {
-
-        padding-left: 20px;
-
-        padding-right: 20px;
-
-    }
-
-
-    .stats {
-
-        padding-left: 20px;
-
-        padding-right: 20px;
-
-    }
-
-
-    .stats-grid {
-
-        grid-template-columns: 1fr 1fr;
-
-    }
-
-
-    .stat:nth-child(2) {
-
-        border-right: none;
-
-    }
-
-
-    .stat:nth-child(-n+2) {
-
-        border-bottom: 1px solid var(--border);
-
-    }
-
-
-    .about-grid {
-
-        grid-template-columns: 1fr;
-
-        gap: 50px;
-
-    }
-
-
-    .job {
-
-        grid-template-columns: 1fr;
-
-        gap: 15px;
-
-    }
-
-
-    .job-type {
-
-        text-align: left;
-
-    }
-
-
-    .achievement-grid {
-
-        grid-template-columns: 1fr 1fr;
-
-    }
-
-
-    .skills {
-
-        grid-template-columns: 1fr;
-
-    }
-
-
-    .education-grid {
-
-        grid-template-columns: 1fr;
-
-    }
-
-
-    .contact-bottom {
-
-        flex-direction: column;
-
-        align-items: flex-start;
-
-    }
-
-}
-
-
-@media(max-width: 600px) {
-
-    .hero h1 {
-
-        font-size: 58px;
-
-    }
-
-
-    .section-title {
-
-        font-size: 46px;
-
-    }
-
-
-    .stats-grid {
-
-        grid-template-columns: 1fr;
-
-    }
-
-
-    .stat {
-
-        border-right: none;
-
-        border-bottom: 1px solid var(--border);
-
-    }
-
-
-    .stat:last-child {
-
-        border-bottom: none;
-
-    }
-
-
-    .achievement-grid {
-
-        grid-template-columns: 1fr;
-
-    }
-
-
-    .case-grid {
-
-        grid-template-columns: 1fr;
-
-    }
-
-
-    .case {
-
-        min-height: 430px;
-
-    }
-
-
-    .case h3 {
-
-        font-size: 34px;
-
-    }
-
-
-    .contact-title {
-
-        font-size: 72px;
-
-        letter-spacing: -4px;
-
-    }
-
-
-    .footer-inner {
-
-        flex-direction: column;
-
-        align-items: flex-start;
-
-        gap: 10px;
-
-    }
-
-}
-
+    .nav-links.open{display:flex}
+    .nav-links a{display:block;padding:.85rem .2rem;border-bottom:1px solid var(--line)}
+    .nav-links li:last-child a{border-bottom:0}
+    header{position:sticky}
+    .nav{position:relative}
+    .cards{grid-template-columns:1fr}
+    .photo-duo{grid-template-columns:1fr}
+    .photo-duo .photo-media{flex:none;aspect-ratio:4/3;min-height:0}
+    section{padding:3.2rem 0}
+    .hero{padding:2.4rem 0 2.8rem}
+    .cv-box{padding:2rem 1.5rem}
+    .brand-name{display:none}
+  }
+  @media (max-width:520px){
+    body{font-size:16px}
+    .stats-grid{grid-template-columns:repeat(2,1fr)}
+    .skills{grid-template-columns:1fr}
+    .hero-cta .btn{flex:1 1 42%;padding:.8rem .6rem}
+    .hero-cta .btn:first-child{flex:1 1 100%}
+    .cv-actions .btn{flex:1 1 100%}
+  }
 </style>
-
 </head>
-
-
 <body>
+<a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
 
-
-<!-- =====================================================
-     CUSTOM CURSOR
-====================================================== -->
-
-<div class="cursor"></div>
-
-
-<!-- =====================================================
-     NAVIGATION
-====================================================== -->
-
-<nav id="navbar">
-
-    <div class="nav-inner">
-
-
-        <a href="#top"
-           class="logo">
-
-            ARAFAT<span> DAWAN</span>
-
-        </a>
-
-
-        <div class="nav-links"
-             id="navLinks">
-
-
-            <a href="#about"
-               data-i18n="nav.about">
-                About
-            </a>
-
-
-            <a href="#experience"
-               data-i18n="nav.experience">
-                Experience
-            </a>
-
-
-            <a href="#work"
-               data-i18n="nav.work">
-                Work
-            </a>
-
-
-            <a href="#expertise"
-               data-i18n="nav.expertise">
-                Expertise
-            </a>
-
-
-            <a href="#education"
-               data-i18n="nav.education">
-                Education
-            </a>
-
-
-            <a href="#contact"
-               class="nav-contact"
-               data-i18n="nav.contact">
-                Let's Talk
-            </a>
-
-
-            <div class="language-switcher">
-
-                <button class="lang-btn active"
-                        data-lang="en">
-                    EN
-                </button>
-
-                <span>/</span>
-
-                <button class="lang-btn"
-                        data-lang="es">
-                    ES
-                </button>
-
-            </div>
-
-
-        </div>
-
-
-        <button class="menu-btn"
-                id="menuBtn">
-
-            <i class="fa-solid fa-bars"></i>
-
-        </button>
-
-
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home" data-i18n-aria="brand_aria" aria-label="Arafat Dawan — home">
+      <span class="brand-mark" aria-hidden="true">AD</span>
+      <span class="brand-name">Arafat Dawan</span>
+    </a>
+    <nav data-i18n-aria="nav_aria" aria-label="Main navigation">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" data-i18n="nav_about">About</a></li>
+        <li><a href="#experience" data-i18n="nav_experience">Experience</a></li>
+        <li><a href="#work" data-i18n="nav_work">Work</a></li>
+        <li><a href="#expertise" data-i18n="nav_expertise">Expertise</a></li>
+        <li><a href="#education" data-i18n="nav_education">Education</a></li>
+        <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div class="lang-toggle" role="group" data-i18n-aria="lang_aria" aria-label="Language">
+        <button type="button" id="btnEn" aria-pressed="true">EN</button>
+        <button type="button" id="btnEs" aria-pressed="false">ES</button>
+      </div>
+      <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" data-i18n-aria="menu_aria" aria-label="Open menu">
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
     </div>
+  </div>
+</header>
 
-</nav>
+<main id="main">
 
-
-
-<main id="top">
-
-
-<!-- =====================================================
-     HERO
-====================================================== -->
-
-<section class="hero">
-
-    <div class="hero-inner">
-
-
-        <div class="location reveal">
-
-            <i class="fa-solid fa-location-dot"></i>
-
-            <span data-i18n="hero.location">
-                Madrid, Spain · Available for Digital Projects
-            </span>
-
+  <!-- Hero -->
+  <div class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow" data-i18n="hero_available">Available for digital projects</p>
+        <h1>Arafat Dawan</h1>
+        <p class="hero-role" data-i18n="hero_role">Digital Media Strategist &amp; Social Media Growth Specialist</p>
+        <p class="hero-intro" data-i18n="hero_intro">I help media brands grow large, engaged audiences across YouTube, Facebook, Instagram and TikTok — with 5+ years of experience in digital media, content strategy and team leadership.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="assets/Arafat_Dawan_CV.pdf" download data-i18n="cv_download">Download CV</a>
+          <a class="btn btn-outline" href="#work" data-i18n="hero_cta_work">Explore My Work</a>
+          <a class="btn btn-outline" href="#contact" data-i18n="hero_cta_contact">Contact Me</a>
         </div>
-
-
-        <h1 class="reveal">
-
-            <span data-i18n="hero.title1">
-                I BUILD
-            </span>
-
-            <br>
-
-            <span class="outline"
-                  data-i18n="hero.title2">
-                DIGITAL
-            </span>
-
-            <br>
-
-            <span data-i18n="hero.title3">
-                AUDIENCES.
-            </span>
-
-        </h1>
-
-
-        <div class="hero-sub reveal"
-             data-i18n="hero.description">
-
-            <strong>Arafat Dawan</strong> is a Digital Media
-            Strategist, Social Media Growth Specialist and
-            Technology-Driven Storyteller with 5+ years of
-            experience scaling audiences, leading digital teams
-            and building high-impact media ecosystems.
-
+        <div class="hero-meta">
+          <span data-i18n="location">Madrid, Spain</span>
+          <span data-i18n="hero_years">5+ years in digital media</span>
+          <span data-i18n="hero_team">Led a 32-person team</span>
+          <a href="mailto:contact@arafatdawan.info.bd">contact@arafatdawan.info.bd</a>
         </div>
-
-
-        <div class="hero-buttons reveal">
-
-
-            <a href="#work"
-               class="btn btn-primary">
-
-                <span data-i18n="hero.buttonWork">
-                    Explore My Work
-                </span>
-
-                <i class="fa-solid fa-arrow-down"></i>
-
-            </a>
-
-
-            <a href="mailto:contact@arafatdawan.info.bd"
-               class="btn">
-
-                <span data-i18n="hero.buttonContact">
-                    Contact Me
-                </span>
-
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-
-            </a>
-
-
+      </div>
+      <div class="hero-photo">
+        <div class="photo-frame">
+          <span class="photo-monogram" aria-hidden="true">AD</span>
+          <img src="assets/profile.jpg" alt="Portrait of Arafat Dawan" data-i18n-alt="photo_alt" width="698" height="960" onerror="this.style.display='none'">
         </div>
-
-
+      </div>
     </div>
+  </div>
 
-
-    <div class="scroll"
-         data-i18n="hero.scroll">
-
-        Scroll to explore ↓
-
+  <!-- Stats -->
+  <div class="stats">
+    <div class="wrap">
+      <div class="stats-grid">
+        <div><span class="stat-num">25M+</span><span class="stat-label" data-i18n="stat_youtube">YouTube audience</span></div>
+        <div><span class="stat-num">18M+</span><span class="stat-label" data-i18n="stat_facebook">Facebook audience</span></div>
+        <div><span class="stat-num">178M</span><span class="stat-label" data-i18n="stat_instagram">Instagram views</span></div>
+        <div><span class="stat-num">1M+</span><span class="stat-label" data-i18n="stat_tiktok">TikTok followers</span></div>
+        <div><span class="stat-num">32</span><span class="stat-label" data-i18n="stat_team">Team members led</span></div>
+        <div><span class="stat-num">4</span><span class="stat-label" data-i18n="stat_promotions">Promotions earned</span></div>
+      </div>
     </div>
+  </div>
 
-</section>
-
-
-
-<!-- =====================================================
-     STATS
-====================================================== -->
-
-<section class="stats">
-
-    <div class="stats-grid">
-
-
-        <div class="stat reveal">
-
-            <div class="stat-number">
-                25M+
-            </div>
-
-            <div class="stat-label"
-                 data-i18n="stats.youtube">
-
-                YouTube audience
-
-            </div>
-
+  <!-- About -->
+  <section id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div>
+          <p class="kicker" data-i18n="about_kicker">About</p>
+          <h2 data-i18n="about_title">Media meets technology.</h2>
+          <div class="about-text">
+            <p data-i18n="about_p1">I am a digital media strategist based in Madrid, Spain, specialising in social media growth for media brands. Over 5+ years in digital media, I have built and led teams that grow audiences at scale across YouTube, Facebook, Instagram and TikTok.</p>
+            <p data-i18n="about_p2">My work combines content strategy, audience insight and hands-on team leadership — from planning what to publish, to understanding why it performs, to building the team that delivers it every day.</p>
+          </div>
         </div>
-
-
-        <div class="stat reveal">
-
-            <div class="stat-number">
-                18M+
-            </div>
-
-            <div class="stat-label"
-                 data-i18n="stats.facebook">
-
-                Facebook audience
-
-            </div>
-
-        </div>
-
-
-        <div class="stat reveal">
-
-            <div class="stat-number">
-                178M
-            </div>
-
-            <div class="stat-label"
-                 data-i18n="stats.instagram">
-
-                Views on one Instagram video
-
-            </div>
-
-        </div>
-
-
-        <div class="stat reveal">
-
-            <div class="stat-number">
-                5+
-            </div>
-
-            <div class="stat-label"
-                 data-i18n="stats.experience">
-
-                Years in digital media
-
-            </div>
-
-        </div>
-
-
+        <figure class="photo about-photo">
+          <div class="photo-media">
+            <img src="assets/office.jpg" alt="Arafat Dawan standing in a modern office" data-i18n-alt="office_alt" width="900" height="1200" loading="lazy">
+          </div>
+          <figcaption data-i18n="office_caption">In the office.</figcaption>
+        </figure>
+      </div>
     </div>
+  </section>
 
-</section>
+  <!-- Experience -->
+  <section id="experience" class="alt">
+    <div class="wrap">
+      <p class="kicker" data-i18n="exp_kicker">Experience</p>
+      <h2 data-i18n="exp_title">Professional experience</h2>
+      <p class="section-intro" data-i18n="exp_intro">From television newsrooms to digital consultancy, my career has centred on one thing: growing audiences with content people actually want to watch and share.</p>
+      <div class="timeline">
 
+        <article class="job">
+          <p class="job-period" data-i18n="job0_period">Nov 2026 — Present</p>
+          <div>
+            <h3>SFTGO SL</h3>
+            <p class="job-role" data-i18n="job0_role">Ayudante Dependiente · Madrid</p>
+            <ul>
+              <li data-i18n="job0_b1">Provide customer service and sales support in Spanish.</li>
+              <li data-i18n="job0_b2">Support day-to-day retail operations and work closely with the team.</li>
+            </ul>
+          </div>
+        </article>
 
+        <article class="job">
+          <p class="job-period" data-i18n="job1_period">2025 — Present</p>
+          <div>
+            <h3>Fancium</h3>
+            <p class="job-role" data-i18n="job1_role">Part-time Consultant</p>
+            <ul>
+              <li data-i18n="job1_b1">Advise on social media strategy and audience growth when the team faces issues or challenges.</li>
+              <li data-i18n="job1_b2">Shape content strategy informed by audience behaviour and performance data.</li>
+              <li data-i18n="job1_b3">Provide ad-hoc support for digital projects from planning through to delivery.</li>
+            </ul>
+          </div>
+        </article>
 
-<!-- =====================================================
-     ABOUT
-====================================================== -->
+        <article class="job">
+          <p class="job-period">2024 — 2025</p>
+          <div>
+            <h3>Desh Television</h3>
+            <p class="job-role" data-i18n="job2_role">Digital Media</p>
+            <ul>
+              <li data-i18n="job2_b1">Led digital content strategy for social platforms, focused on consistent audience growth.</li>
+              <li data-i18n="job2_b2">Coordinated a content team to publish at pace while keeping quality high.</li>
+              <li data-i18n="job2_b3">Used performance insight to refine formats, timing and platform priorities.</li>
+            </ul>
+          </div>
+        </article>
 
-<section id="about">
+        <article class="job">
+          <p class="job-period">2021 — 2024</p>
+          <div>
+            <h3>Somoy TV</h3>
+            <p class="job-role" data-i18n="job3_role">Digital Media</p>
+            <ul>
+              <li data-i18n="job3_b1">Grew digital audiences across YouTube, Facebook, Instagram and TikTok.</li>
+              <li data-i18n="job3_b2">Led a 32-person team responsible for day-to-day social media output.</li>
+              <li data-i18n="job3_b3">Earned 4 promotions through sustained audience growth and team results.</li>
+            </ul>
+          </div>
+        </article>
 
-    <div class="container">
-
-
-        <div class="section-label reveal"
-             data-i18n="about.label">
-
-            01 — About
-
+      </div>
+      <figure class="photo team-photo">
+        <div class="photo-media">
+          <img src="assets/team.jpg" alt="Arafat Dawan with his digital media team on a rooftop" data-i18n-alt="team_alt" width="1200" height="1018" loading="lazy">
         </div>
-
-
-        <h2 class="section-title reveal">
-
-            <span data-i18n="about.title1">
-                Media meets
-            </span>
-
-            <span data-i18n="about.title2">
-                technology.
-            </span>
-
-        </h2>
-
-
-        <div class="about-grid">
-
-
-            <div class="about-text reveal">
-
-
-                <p data-i18n="about.p1">
-
-                    I started my professional journey at
-                    <strong>Somoy TV in 2021</strong> as a trainee.
-                    Over the next four years, I earned four promotions
-                    and became Department In-Charge.
-
-                </p>
-
-
-                <p data-i18n="about.p2">
-
-                    My work has focused on the technical and strategic
-                    side of social media — from troubleshooting platform
-                    issues and maintaining page quality to improving
-                    reach, engagement, distribution and audience growth.
-
-                </p>
-
-
-                <p data-i18n="about.p3">
-
-                    Later, as a <strong>Manager at Desh Television</strong>,
-                    I led a team of 32 people and worked on rebuilding
-                    the organisation's digital presence.
-
-                </p>
-
-
-                <p data-i18n="about.p4">
-
-                    Today, I work as a consultant, helping content creators,
-                    public figures and campaigns with the technical and
-                    strategic side of their digital platforms.
-
-                </p>
-
-
-            </div>
-
-
-            <div class="about-list reveal">
-
-
-                <div class="about-item">
-
-                    <span data-i18n="about.info.location">
-                        Based in
-                    </span>
-
-                    <span>
-                        Madrid, Spain
-                    </span>
-
-                </div>
-
-
-                <div class="about-item">
-
-                    <span data-i18n="about.info.experience">
-                        Experience
-                    </span>
-
-                    <span>
-                        5+ Years
-                    </span>
-
-                </div>
-
-
-                <div class="about-item">
-
-                    <span data-i18n="about.info.focus">
-                        Focus
-                    </span>
-
-                    <span data-i18n="about.info.focusValue">
-                        Digital Media & Growth
-                    </span>
-
-                </div>
-
-
-                <div class="about-item">
-
-                    <span data-i18n="about.info.platforms">
-                        Platforms
-                    </span>
-
-                    <span>
-                        Facebook · YouTube · Instagram · TikTok
-                    </span>
-
-                </div>
-
-
-                <div class="about-item">
-
-                    <span data-i18n="about.info.leadership">
-                        Leadership
-                    </span>
-
-                    <span>
-                        32+ People
-                    </span>
-
-                </div>
-
-
-                <div class="about-item">
-
-                    <span data-i18n="about.info.role">
-                        Current Role
-                    </span>
-
-                    <span data-i18n="about.info.roleValue">
-                        Digital Consultant
-                    </span>
-
-                </div>
-
-
-            </div>
-
-        </div>
-
+        <figcaption data-i18n="team_caption">With the digital media team.</figcaption>
+      </figure>
     </div>
-
-</section>
-
-
-
-<!-- =====================================================
-     EXPERIENCE
-====================================================== -->
-
-<section id="experience"
-         class="experience">
-
-    <div class="container">
-
-
-        <div class="section-label reveal"
-             data-i18n="experience.label">
-
-            02 — Experience
-
-        </div>
-
-
-        <h2 class="section-title reveal">
-
-            <span data-i18n="experience.title1">
-                From trainee
-            </span>
-
-            <span data-i18n="experience.title2">
-                to strategist.
-            </span>
-
-        </h2>
-
-
-        <div class="timeline">
-
-
-            <!-- SOMOY TV -->
-
-            <article class="job reveal">
-
-
-                <div class="job-year">
-
-                    2021 — 2025
-
-                </div>
-
-
-                <div>
-
-
-                    <h3 class="job-title">
-                        Somoy TV
-                    </h3>
-
-
-                    <div class="job-company"
-                         data-i18n="jobs.somoy.position">
-
-                        Trainee → Department In-Charge
-
-                    </div>
-
-
-                    <p class="job-description"
-                       data-i18n="jobs.somoy.description">
-
-                        Started as a trainee and progressed through
-                        four promotions to become Department In-Charge.
-                        Worked deeply across Facebook, YouTube,
-                        Instagram, TikTok and other digital platforms.
-
-                    </p>
-
-
-                    <div class="job-tags">
-
-
-                        <span class="tag"
-                              data-i18n="jobs.somoy.tag1">
-                            4 Promotions
-                        </span>
-
-
-                        <span class="tag">
-                            18M+ Facebook
-                        </span>
-
-
-                        <span class="tag">
-                            25M+ YouTube
-                        </span>
-
-
-                        <span class="tag">
-                            1M+ TikTok
-                        </span>
-
-
-                        <span class="tag">
-                            178M Instagram
-                        </span>
-
-
-                    </div>
-
-
-                </div>
-
-
-                <div class="job-type"
-                     data-i18n="jobs.digitalMedia">
-
-                    Digital Media
-
-                </div>
-
-
-            </article>
-
-
-
-            <!-- DESH TV -->
-
-            <article class="job reveal">
-
-
-                <div class="job-year">
-
-                    2024 — 2025
-
-                </div>
-
-
-                <div>
-
-
-                    <h3 class="job-title">
-                        Desh Television
-                    </h3>
-
-
-                    <div class="job-company"
-                         data-i18n="jobs.desh.position">
-
-                        Manager
-
-                    </div>
-
-
-                    <p class="job-description"
-                       data-i18n="jobs.desh.description">
-
-                        Led a 32-member team responsible for digital
-                        media operations. Worked on improving the
-                        organisation's Facebook, YouTube, TikTok and
-                        broader social media performance.
-
-                    </p>
-
-
-                    <div class="job-tags">
-
-
-                        <span class="tag">
-                            32 People
-                        </span>
-
-
-                        <span class="tag">
-                            2M+ Growth
-                        </span>
-
-
-                        <span class="tag">
-                            1M+ FB / YouTube
-                        </span>
-
-
-                        <span class="tag">
-                            400K TikTok
-                        </span>
-
-
-                        <span class="tag">
-                            1M TikTok Likes
-                        </span>
-
-
-                    </div>
-
-
-                </div>
-
-
-                <div class="job-type"
-                     data-i18n="jobs.management">
-
-                    Management
-
-                </div>
-
-
-            </article>
-
-
-
-            <!-- FANCIUM -->
-
-            <article class="job reveal">
-
-
-                <div class="job-year">
-
-                    2025 — Present
-
-                </div>
-
-
-                <div>
-
-
-                    <h3 class="job-title">
-                        Fancium
-                    </h3>
-
-
-                    <div class="job-company"
-                         data-i18n="jobs.fancium.position">
-
-                        Consultant
-
-                    </div>
-
-
-                    <p class="job-description"
-                       data-i18n="jobs.fancium.description">
-
-                        Consulting on digital platforms, social media
-                        technology, audience growth and PR operations
-                        for content creators, public figures and
-                        political campaigns.
-
-                    </p>
-
-
-                    <div class="job-tags">
-
-
-                        <span class="tag"
-                              data-i18n="jobs.fancium.tag1">
-                            Digital Consulting
-                        </span>
-
-
-                        <span class="tag"
-                              data-i18n="jobs.fancium.tag2">
-                            Technical Social Media
-                        </span>
-
-
-                        <span class="tag"
-                              data-i18n="jobs.fancium.tag3">
-                            Digital PR
-                        </span>
-
-
-                        <span class="tag"
-                              data-i18n="jobs.fancium.tag4">
-                            Audience Growth
-                        </span>
-
-
-                    </div>
-
-
-                </div>
-
-
-                <div class="job-type"
-                     data-i18n="jobs.consulting">
-
-                    Consulting
-
-                </div>
-
-
-            </article>
-
-
-        </div>
-
+  </section>
+
+  <!-- Selected work -->
+  <section id="work">
+    <div class="wrap">
+      <p class="kicker" data-i18n="work_kicker">Selected Work</p>
+      <h2 data-i18n="work_title">Work that moved the numbers</h2>
+      <p class="section-intro" data-i18n="work_intro">A snapshot of the audiences and results behind my experience.</p>
+      <div class="cards">
+        <article class="card">
+          <span class="card-tag" data-i18n="work1_tag">25M+ YouTube · 18M+ Facebook</span>
+          <h3>Somoy TV</h3>
+          <p data-i18n="work1_text">Built and led the digital operation that grew Somoy TV's social audiences to 25M+ on YouTube and 18M+ on Facebook, with a 32-person team publishing every day.</p>
+        </article>
+        <article class="card">
+          <span class="card-tag" data-i18n="work2_tag">178M Instagram views</span>
+          <h3>Desh TV</h3>
+          <p data-i18n="work2_text">Directed social content strategy at Desh Television, contributing to 178M Instagram views through format-led, shareable video content.</p>
+        </article>
+        <article class="card">
+          <span class="card-tag" data-i18n="work3_tag">Digital communications</span>
+          <h3 data-i18n="work3_title">Political PR</h3>
+          <p data-i18n="work3_text">Planned and delivered digital public-relations content designed to reach, inform and engage large online audiences quickly and credibly.</p>
+        </article>
+        <article class="card">
+          <span class="card-tag" data-i18n="work4_tag">1M+ followers</span>
+          <h3 data-i18n="work4_title">TikTok Growth</h3>
+          <p data-i18n="work4_text">Grew a TikTok presence to 1M+ followers by adapting news and entertainment formats to the platform's short-form, trend-driven style.</p>
+        </article>
+      </div>
+      <div class="photo-duo">
+        <figure class="photo awards-photo">
+          <div class="photo-media">
+            <img src="assets/youtube-awards.jpg" alt="Arafat Dawan standing in front of a display of YouTube Creator Awards" data-i18n-alt="awards_alt" width="960" height="960" loading="lazy">
+          </div>
+          <figcaption data-i18n="awards_caption">YouTube Creator Awards on display.</figcaption>
+        </figure>
+        <figure class="photo event-photo">
+          <div class="photo-media">
+            <img src="assets/event.jpg" alt="Arafat Dawan at the Coke Studio Bangla event" data-i18n-alt="event_alt" width="900" height="1601" loading="lazy">
+          </div>
+          <figcaption data-i18n="event_caption">Covering Coke Studio Bangla at BASIS SoftExpo 2023.</figcaption>
+        </figure>
+      </div>
     </div>
-
-</section>
-
-
-
-<!-- =====================================================
-     ACHIEVEMENTS
-====================================================== -->
-
-<section>
-
-    <div class="container">
-
-
-        <div class="section-label reveal"
-             data-i18n="achievements.label">
-
-            03 — Achievements
-
-        </div>
-
-
-        <h2 class="section-title reveal">
-
-            <span data-i18n="achievements.title1">
-                Numbers tell
-            </span>
-
-            <span data-i18n="achievements.title2">
-                the story.
-            </span>
-
-        </h2>
-
-
-        <div class="achievement-grid">
-
-
-            <div class="achievement reveal">
-
-
-                <div class="achievement-number">
-                    25M+
-                </div>
-
-
-                <div>
-
-                    <h3 data-i18n="achievements.youtube.title">
-                        YouTube Audience
-                    </h3>
-
-                    <p data-i18n="achievements.youtube.text">
-
-                        Worked during the growth journey of
-                        Somoy TV's YouTube ecosystem.
-
-                    </p>
-
-                </div>
-
-
-            </div>
-
-
-
-            <div class="achievement reveal">
-
-
-                <div class="achievement-number">
-                    18M+
-                </div>
-
-
-                <div>
-
-                    <h3 data-i18n="achievements.facebook.title">
-                        Facebook Growth
-                    </h3>
-
-                    <p data-i18n="achievements.facebook.text">
-
-                        Helped grow the Facebook community from
-                        approximately 12M to 18M during my tenure.
-
-                    </p>
-
-                </div>
-
-
-            </div>
-
-
-
-            <div class="achievement reveal">
-
-
-                <div class="achievement-number">
-                    178M
-                </div>
-
-
-                <div>
-
-                    <h3 data-i18n="achievements.instagram.title">
-                        Instagram Views
-                    </h3>
-
-                    <p data-i18n="achievements.instagram.text">
-
-                        One Instagram video reached approximately
-                        178 million views.
-
-                    </p>
-
-                </div>
-
-
-            </div>
-
-
-
-            <div class="achievement reveal">
-
-
-                <div class="achievement-number">
-                    1M+
-                </div>
-
-
-                <div>
-
-                    <h3 data-i18n="achievements.tiktok.title">
-                        TikTok Followers
-                    </h3>
-
-                    <p data-i18n="achievements.tiktok.text">
-
-                        Built a TikTok presence from the ground up
-                        to more than one million followers.
-
-                    </p>
-
-                </div>
-
-
-            </div>
-
-
-
-            <div class="achievement reveal">
-
-
-                <div class="achievement-number">
-                    32
-                </div>
-
-
-                <div>
-
-                    <h3 data-i18n="achievements.team.title">
-                        Team Members
-                    </h3>
-
-                    <p data-i18n="achievements.team.text">
-
-                        Led a 32-member digital media team at
-                        Desh Television.
-
-                    </p>
-
-                </div>
-
-
-            </div>
-
-
-
-            <div class="achievement reveal">
-
-
-                <div class="achievement-number">
-                    4×
-                </div>
-
-
-                <div>
-
-                    <h3 data-i18n="achievements.promotions.title">
-                        Promotions
-                    </h3>
-
-                    <p data-i18n="achievements.promotions.text">
-
-                        Promoted four times in four years at
-                        Somoy TV.
-
-                    </p>
-
-                </div>
-
-
-            </div>
-
-
-        </div>
-
+  </section>
+
+  <!-- Expertise -->
+  <section id="expertise" class="alt">
+    <div class="wrap">
+      <p class="kicker" data-i18n="skills_kicker">Expertise</p>
+      <h2 data-i18n="skills_title">What I do best</h2>
+      <p class="section-intro" data-i18n="skills_intro">The core skills behind the audience numbers.</p>
+      <div class="skills">
+        <article class="skill">
+          <h3 data-i18n="skill1_title">Social Media Strategy</h3>
+          <p data-i18n="skill1_text">Platform-by-platform strategies that turn publishing into sustained, measurable growth.</p>
+        </article>
+        <article class="skill">
+          <h3 data-i18n="skill2_title">Audience Growth</h3>
+          <p data-i18n="skill2_text">Building large, engaged followings across YouTube, Facebook, Instagram and TikTok.</p>
+        </article>
+        <article class="skill">
+          <h3 data-i18n="skill3_title">Content Strategy</h3>
+          <p data-i18n="skill3_text">Formats, calendars and editorial planning shaped by what audiences actually watch and share.</p>
+        </article>
+        <article class="skill">
+          <h3 data-i18n="skill4_title">Digital Marketing</h3>
+          <p data-i18n="skill4_text">Campaign thinking that connects content, distribution and audience insight.</p>
+        </article>
+        <article class="skill">
+          <h3 data-i18n="skill5_title">Team Leadership</h3>
+          <p data-i18n="skill5_text">Leading a 32-person team to publish consistently, at pace and to a high standard.</p>
+        </article>
+        <article class="skill">
+          <h3 data-i18n="skill6_title">Front-End Web Development</h3>
+          <p data-i18n="skill6_text">Building clean, fast, responsive websites with HTML, CSS and JavaScript.</p>
+        </article>
+      </div>
     </div>
+  </section>
 
-</section>
-
-
-
-<!-- =====================================================
-     SELECTED WORK
-====================================================== -->
-
-<section id="work"
-         class="cases">
-
-    <div class="container">
-
-
-        <div class="section-label reveal"
-             data-i18n="work.label">
-
-            04 — Selected Work
-
+  <!-- Education & languages -->
+  <section id="education">
+    <div class="wrap two-col">
+      <div>
+        <p class="kicker" data-i18n="edu_kicker">Education</p>
+        <h2 data-i18n="edu_title">Education</h2>
+        <div class="edu-item">
+          <h3 data-i18n="edu1_degree">Master's in Film and Media</h3>
+          <p>University of Copenhagen</p>
         </div>
-
-
-        <h2 class="section-title reveal">
-
-            <span data-i18n="work.title1">
-                Turning platforms
-            </span>
-
-            <span data-i18n="work.title2">
-                into growth engines.
-            </span>
-
-        </h2>
-
-
-        <div class="case-grid">
-
-
-            <!-- CASE 1 -->
-
-            <article class="case reveal">
-
-
-                <span class="case-number">
-                    CASE / 01
-                </span>
-
-
-                <div>
-
-
-                    <h3>
-                        Somoy TV
-                    </h3>
-
-
-                    <p data-i18n="cases.somoy.text">
-
-                        Five years of hands-on experience managing
-                        large-scale digital media operations across
-                        Facebook, YouTube, Instagram, TikTok and
-                        other platforms.
-
-                    </p>
-
-
-                    <div class="case-result">
-
-                        25M+ YouTube · 18M+ Facebook
-
-                    </div>
-
-
-                </div>
-
-
-            </article>
-
-
-
-            <!-- CASE 2 -->
-
-            <article class="case reveal">
-
-
-                <span class="case-number">
-                    CASE / 02
-                </span>
-
-
-                <div>
-
-
-                    <h3>
-                        Desh TV
-                    </h3>
-
-
-                    <p data-i18n="cases.desh.text">
-
-                        Managed a 32-person team and worked on
-                        rebuilding the digital presence of the
-                        television network.
-
-                    </p>
-
-
-                    <div class="case-result"
-                         data-i18n="cases.desh.result">
-
-                        2M+ Audience Growth
-
-                    </div>
-
-
-                </div>
-
-
-            </article>
-
-
-
-            <!-- CASE 3 -->
-
-            <article class="case reveal">
-
-
-                <span class="case-number">
-                    CASE / 03
-                </span>
-
-
-                <div>
-
-
-                    <h3 data-i18n="cases.political.title">
-                        Political PR
-                    </h3>
-
-
-                    <p data-i18n="cases.political.text">
-
-                        Worked on PR and technical digital operations
-                        for a successful Bangladesh parliamentary
-                        election campaign.
-
-                    </p>
-
-
-                    <div class="case-result"
-                         data-i18n="cases.political.result">
-
-                        2M Reach · 5 Months
-
-                    </div>
-
-
-                </div>
-
-
-            </article>
-
-
-
-            <!-- CASE 4 -->
-
-            <article class="case reveal">
-
-
-                <span class="case-number">
-                    CASE / 04
-                </span>
-
-
-                <div>
-
-
-                    <h3 data-i18n="cases.tiktok.title">
-                        TikTok Growth
-                    </h3>
-
-
-                    <p data-i18n="cases.tiktok.text">
-
-                        Built and developed TikTok operations from
-                        the beginning, focusing on distribution,
-                        engagement and audience behaviour.
-
-                    </p>
-
-
-                    <div class="case-result">
-
-                        1M+ Followers
-
-                    </div>
-
-
-                </div>
-
-
-            </article>
-
-
+        <div class="edu-item">
+          <h3 data-i18n="edu2_degree">B.Sc. in Computer Science &amp; Engineering</h3>
+          <p>Bangladesh University of Business and Technology</p>
         </div>
-
+        <figure class="photo edu-photo">
+          <div class="photo-media">
+            <img src="assets/copenhagen.jpg" alt="Arafat Dawan in front of the University of Copenhagen building" data-i18n-alt="copenhagen_alt" width="1000" height="1000" loading="lazy">
+          </div>
+          <figcaption data-i18n="copenhagen_caption">University of Copenhagen.</figcaption>
+        </figure>
+      </div>
+      <div>
+        <p class="kicker" data-i18n="lang_kicker">Languages</p>
+        <h2 data-i18n="lang_title">Languages</h2>
+        <ul class="lang-list">
+          <li><span data-i18n="lang_bengali">Bengali</span><span class="lang-level" data-i18n="lang_native">Native</span></li>
+          <li><span data-i18n="lang_english">English</span><span class="lang-level" data-i18n="lang_professional">Professional</span></li>
+          <li><span data-i18n="lang_spanish">Spanish</span><span class="lang-level" data-i18n="lang_a2">A2 level</span></li>
+        </ul>
+      </div>
     </div>
+  </section>
 
-</section>
-
-
-
-<!-- =====================================================
-     EXPERTISE
-====================================================== -->
-
-<section id="expertise">
-
-    <div class="container">
-
-
-        <div class="section-label reveal"
-             data-i18n="expertise.label">
-
-            05 — Expertise
-
+  <!-- CV -->
+  <section class="alt" id="cv">
+    <div class="wrap">
+      <div class="cv-box">
+        <div>
+          <h2 data-i18n="cv_title">Curriculum Vitae</h2>
+          <p data-i18n="cv_text">Want the full picture? View or download my CV for a complete summary of my experience, achievements and skills.</p>
         </div>
-
-
-        <h2 class="section-title reveal">
-
-            <span data-i18n="expertise.title1">
-                Strategy,
-            </span>
-
-            <span data-i18n="expertise.title2">
-                technology & growth.
-            </span>
-
-        </h2>
-
-
-        <div class="skills">
-
-
-            <div class="skill reveal">
-
-                <div class="skill-top">
-
-                    <span class="skill-name"
-                          data-i18n="skills.social">
-                        Social Media Strategy
-                    </span>
-
-                    <span class="skill-percent">
-                        98%
-                    </span>
-
-                </div>
-
-                <div class="skill-bar">
-
-                    <div class="skill-progress"
-                         data-width="98%">
-                    </div>
-
-                </div>
-
-            </div>
-
-
-
-            <div class="skill reveal">
-
-                <div class="skill-top">
-
-                    <span class="skill-name"
-                          data-i18n="skills.growth">
-                        Audience Growth
-                    </span>
-
-                    <span class="skill-percent">
-                        97%
-                    </span>
-
-                </div>
-
-                <div class="skill-bar">
-
-                    <div class="skill-progress"
-                         data-width="97%">
-                    </div>
-
-                </div>
-
-            </div>
-
-
-
-            <div class="skill reveal">
-
-                <div class="skill-top">
-
-                    <span class="skill-name">
-                        Facebook
-                    </span>
-
-                    <span class="skill-percent">
-                        98%
-                    </span>
-
-                </div>
-
-                <div class="skill-bar">
-
-                    <div class="skill-progress"
-                         data-width="98%">
-                    </div>
-
-                </div>
-
-            </div>
-
-
-
-            <div class="skill reveal">
-
-                <div class="skill-top">
-
-                    <span class="skill-name">
-                        YouTube
-                    </span>
-
-                    <span class="skill-percent">
-                        98%
-                    </span>
-
-                </div>
-
-                <div class="skill-bar">
-
-                    <div class="skill-progress"
-                         data-width="98%">
-                    </div>
-
-                </div>
-
-            </div>
-
-
-
-            <div class="skill reveal">
-
-                <div class="skill-top">
-
-                    <span class="skill-name">
-                        TikTok
-                    </span>
-
-                    <span class="skill-percent">
-                        95%
-                    </span>
-
-                </div>
-
-                <div class="skill-bar">
-
-                    <div class="skill-progress"
-                         data-width="95%">
-                    </div>
-
-                </div>
-
-            </div>
-
-
-
-            <div class="skill reveal">
-
-                <div class="skill-top">
-
-                    <span class="skill-name">
-                        Instagram
-                    </span>
-
-                    <span class="skill-percent">
-                        95%
-                    </span>
-
-                </div>
-
-                <div class="skill-bar">
-
-                    <div class="skill-progress"
-                         data-width="95%">
-                    </div>
-
-                </div>
-
-            </div>
-
-
-
-            <div class="skill reveal">
-
-                <div class="skill-top">
-
-                    <span class="skill-name"
-                          data-i18n="skills.pr">
-                        Digital PR
-                    </span>
-
-                    <span class="skill-percent">
-                        94%
-                    </span>
-
-                </div>
-
-                <div class="skill-bar">
-
-                    <div class="skill-progress"
-                         data-width="94%">
-                    </div>
-
-                </div>
-
-            </div>
-
-
-
-            <div class="skill reveal">
-
-                <div class="skill-top">
-
-                    <span class="skill-name"
-                          data-i18n="skills.web">
-                        Front-End Web Development
-                    </span>
-
-                    <span class="skill-percent">
-                        85%
-                    </span>
-
-                </div>
-
-                <div class="skill-bar">
-
-                    <div class="skill-progress"
-                         data-width="85%">
-                    </div>
-
-                </div>
-
-            </div>
-
-
-
-            <div class="skill reveal">
-
-                <div class="skill-top">
-
-                    <span class="skill-name"
-                          data-i18n="skills.cloudflare">
-                        Cloudflare & DNS
-                    </span>
-
-                    <span class="skill-percent">
-                        85%
-                    </span>
-
-                </div>
-
-                <div class="skill-bar">
-
-                    <div class="skill-progress"
-                         data-width="85%">
-                    </div>
-
-                </div>
-
-            </div>
-
-
-
-            <div class="skill reveal">
-
-                <div class="skill-top">
-
-                    <span class="skill-name"
-                          data-i18n="skills.content">
-                        Content Strategy
-                    </span>
-
-                    <span class="skill-percent">
-                        96%
-                    </span>
-
-                </div>
-
-                <div class="skill-bar">
-
-                    <div class="skill-progress"
-                         data-width="96%">
-                    </div>
-
-                </div>
-
-            </div>
-
-
+        <div class="cv-actions">
+          <a class="btn btn-light" href="assets/Arafat_Dawan_CV.pdf" target="_blank" rel="noopener" data-i18n="cv_view">View CV</a>
+          <a class="btn btn-ghost" href="assets/Arafat_Dawan_CV.pdf" download data-i18n="cv_download">Download CV</a>
         </div>
-
+      </div>
     </div>
+  </section>
 
-</section>
-
-
-
-<!-- =====================================================
-     EDUCATION
-====================================================== -->
-
-<section id="education"
-         class="education">
-
-    <div class="container">
-
-
-        <div class="section-label reveal"
-             data-i18n="education.label">
-
-            06 — Education
-
+  <!-- Contact -->
+  <section id="contact">
+    <div class="wrap">
+      <p class="kicker" data-i18n="contact_kicker">Contact</p>
+      <h2 data-i18n="contact_title">Let's talk</h2>
+      <p class="section-intro" data-i18n="contact_intro">I am based in Madrid, Spain and available for digital projects. The fastest way to reach me is WhatsApp or email.</p>
+      <div class="contact-grid">
+        <ul class="contact-list">
+          <li>
+            <span class="label" data-i18n="contact_email_label">Email</span>
+            <a href="mailto:contact@arafatdawan.info.bd">contact@arafatdawan.info.bd</a>
+          </li>
+          <li>
+            <span class="label" data-i18n="contact_phone_label">Phone</span>
+            <a href="tel:+34617094630">+34 617 094 630</a>
+          </li>
+          <li>
+            <span class="label" data-i18n="contact_location_label">Location</span>
+            <span class="value" data-i18n="location">Madrid, Spain</span>
+          </li>
+        </ul>
+        <div class="contact-actions">
+          <a class="btn btn-whatsapp" href="https://wa.me/34617094630" target="_blank" rel="noopener" data-i18n="contact_whatsapp">Message me on WhatsApp</a>
+          <a class="btn btn-primary" href="mailto:contact@arafatdawan.info.bd" data-i18n="contact_email_btn">Send me an email</a>
+          <div class="socials">
+            <a href="https://www.linkedin.com/in/arafatdawan" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://facebook.com/ap.dawan" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://instagram.com/premdawan" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://github.com/arafatdawan" target="_blank" rel="noopener">GitHub</a>
+          </div>
         </div>
-
-
-        <h2 class="section-title reveal">
-
-            <span data-i18n="education.title1">
-                Engineering brain.
-            </span>
-
-            <span data-i18n="education.title2">
-                Media soul.
-            </span>
-
-        </h2>
-
-
-        <div class="education-grid">
-
-
-            <div class="education-card reveal">
-
-
-                <div>
-
-
-                    <div class="degree"
-                         data-i18n="education.master">
-
-                        Master's Degree
-
-                    </div>
-
-
-                    <div class="school">
-
-                        Film and Media —
-                        University of Copenhagen
-
-                    </div>
-
-
-                </div>
-
-
-                <div class="education-description"
-                     data-i18n="education.masterText">
-
-                    Film, media, storytelling, communication and
-                    contemporary media ecosystems.
-
-                </div>
-
-
-            </div>
-
-
-
-            <div class="education-card reveal">
-
-
-                <div>
-
-
-                    <div class="degree"
-                         data-i18n="education.bachelor">
-
-                        B.Sc. Engineering
-
-                    </div>
-
-
-                    <div class="school">
-
-                        Computer Science & Engineering —
-                        Bangladesh University of Business and Technology
-
-                    </div>
-
-
-                </div>
-
-
-                <div class="education-description"
-                     data-i18n="education.bachelorText">
-
-                    Computer science, software engineering,
-                    technology and technical problem solving.
-
-                </div>
-
-
-            </div>
-
-
-        </div>
-
+      </div>
     </div>
-
-</section>
-
-
-
-<!-- =====================================================
-     CV
-====================================================== -->
-
-<section class="cv-section">
-
-    <div class="container">
-
-
-        <div class="section-label reveal"
-             data-i18n="cv.label">
-
-            07 — Curriculum Vitae
-
-        </div>
-
-
-        <div class="cv-box reveal">
-
-
-            <h3 data-i18n="cv.title">
-
-                Want the complete story?
-
-            </h3>
-
-
-            <p data-i18n="cv.text">
-
-                Explore my complete professional background,
-                experience, education and technical skills.
-
-            </p>
-
-
-            <!-- CHANGE cv.pdf TO YOUR ACTUAL FILE -->
-
-            <!-- View CV -->
-<a href="assets/Arafat_Dawan_CV.pdf"
-   target="_blank"
-   class="btn btn-primary">
-
-    <i class="fa-solid fa-file-pdf"></i>
-
-    <span data-i18n="cv.view">
-        View My CV
-    </span>
-
-</a>
-
-<!-- Download CV -->
-<a href="assets/Arafat_Dawan_CV.pdf"
-   download
-   class="btn">
-
-    <i class="fa-solid fa-download"></i>
-
-    <span data-i18n="cv.download">
-        Download CV
-    </span>
-
-</a>
-
-            </a>
-
-
-        </div>
-
-    </div>
-
-</section>
-
-
-
-<!-- =====================================================
-     LANGUAGES
-====================================================== -->
-
-<section>
-
-    <div class="container">
-
-
-        <div class="section-label reveal"
-             data-i18n="languages.label">
-
-            08 — Languages
-
-        </div>
-
-
-        <h2 class="section-title reveal">
-
-            <span data-i18n="languages.title1">
-                Communicate
-            </span>
-
-            <span data-i18n="languages.title2">
-                without borders.
-            </span>
-
-        </h2>
-
-
-        <div class="about-list"
-             style="margin-top:70px;">
-
-
-            <div class="about-item reveal">
-
-                <span data-i18n="languages.bengali">
-                    Bengali
-                </span>
-
-                <span data-i18n="languages.native">
-                    Native
-                </span>
-
-            </div>
-
-
-            <div class="about-item reveal">
-
-                <span>
-                    English
-                </span>
-
-                <span data-i18n="languages.professional">
-                    Professional
-                </span>
-
-            </div>
-
-
-            <div class="about-item reveal">
-
-                <span>
-                    Spanish
-                </span>
-
-                <span data-i18n="languages.learning">
-                    Learning
-                </span>
-
-            </div>
-
-
-        </div>
-
-    </div>
-
-</section>
-
-
-
-<!-- =====================================================
-     CONTACT
-====================================================== -->
-
-<section id="contact"
-         class="contact">
-
-    <div class="container">
-
-
-        <div class="section-label reveal"
-             data-i18n="contact.label">
-
-            09 — Contact
-
-        </div>
-
-
-        <h2 class="contact-title reveal">
-
-            <span data-i18n="contact.title1">
-                LET'S
-            </span>
-
-            <br>
-
-            <span data-i18n="contact.title2">
-                BUILD.
-            </span>
-
-        </h2>
-
-
-        <div class="contact-bottom reveal">
-
-
-            <div class="contact-info">
-
-
-                <a href="mailto:contact@arafatdawan.info.bd"
-                   class="contact-email">
-
-                    contact@arafatdawan.info.bd
-
-                </a>
-
-
-                <div class="contact-location">
-
-                    <i class="fa-solid fa-location-dot"></i>
-
-                    Madrid, Spain
-
-                </div>
-
-
-                <a href="tel:+34617094630"
-                   class="contact-location">
-
-                    <i class="fa-solid fa-phone"></i>
-
-                    +34 617 094 630
-
-                </a>
-
-
-            </div>
-
-
-            <div class="socials">
-
-
-                <a href="https://linkedin.com/in/arafatdawan"
-                   target="_blank"
-                   rel="noopener"
-                   class="social"
-                   aria-label="LinkedIn">
-
-                    <i class="fa-brands fa-linkedin-in"></i>
-
-                </a>
-
-
-                <a href="https://facebook.com/ap.dawan"
-                   target="_blank"
-                   rel="noopener"
-                   class="social"
-                   aria-label="Facebook">
-
-                    <i class="fa-brands fa-facebook-f"></i>
-
-                </a>
-
-
-                <a href="https://instagram.com/premdawan"
-                   target="_blank"
-                   rel="noopener"
-                   class="social"
-                   aria-label="Instagram">
-
-                    <i class="fa-brands fa-instagram"></i>
-
-                </a>
-
-
-                <a href="https://github.com/arafatdawan"
-                   target="_blank"
-                   rel="noopener"
-                   class="social"
-                   aria-label="GitHub">
-
-                    <i class="fa-brands fa-github"></i>
-
-                </a>
-
-
-            </div>
-
-
-        </div>
-
-    </div>
-
-</section>
-
+  </section>
 
 </main>
 
-
-
-<!-- =====================================================
-     FOOTER
-====================================================== -->
-
 <footer>
-
-    <div class="footer-inner">
-
-
-        <span>
-            © <span id="year"></span> Arafat Dawan
-        </span>
-
-
-        <span data-i18n="footer.text">
-
-            Digital Media · Technology · Growth
-
-        </span>
-
-
-    </div>
-
+  <div class="wrap">
+    <p class="foot-name">Arafat Dawan</p>
+    <p><span data-i18n="footer_role">Digital Media Strategist</span> · <span data-i18n="location">Madrid, Spain</span></p>
+    <p>© 2026 Arafat Dawan. <span data-i18n="footer_rights">All rights reserved.</span></p>
+  </div>
 </footer>
 
-
-
 <script>
-
-/* =========================================================
-   TRANSLATIONS
-========================================================= */
-
-const translations = {
-
+(function(){
+  var translations = {
     en: {
-
-        "nav.about": "About",
-
-        "nav.experience": "Experience",
-
-        "nav.work": "Work",
-
-        "nav.expertise": "Expertise",
-
-        "nav.education": "Education",
-
-        "nav.contact": "Let's Talk",
-
-
-        "hero.location":
-            "Madrid, Spain · Available for Digital Projects",
-
-        "hero.title1":
-            "I BUILD",
-
-        "hero.title2":
-            "DIGITAL",
-
-        "hero.title3":
-            "AUDIENCES.",
-
-        "hero.description":
-            "<strong>Arafat Dawan</strong> is a Digital Media Strategist, Social Media Growth Specialist and Technology-Driven Storyteller with 5+ years of experience scaling audiences, leading digital teams and building high-impact media ecosystems.",
-
-        "hero.buttonWork":
-            "Explore My Work",
-
-        "hero.buttonContact":
-            "Contact Me",
-
-        "hero.scroll":
-            "Scroll to explore ↓",
-
-
-        "stats.youtube":
-            "YouTube audience",
-
-        "stats.facebook":
-            "Facebook audience",
-
-        "stats.instagram":
-            "Views on one Instagram video",
-
-        "stats.experience":
-            "Years in digital media",
-
-
-        "about.label":
-            "01 — About",
-
-        "about.title1":
-            "Media meets",
-
-        "about.title2":
-            "technology.",
-
-        "about.p1":
-            "I started my professional journey at <strong>Somoy TV in 2021</strong> as a trainee. Over the next four years, I earned four promotions and became Department In-Charge.",
-
-        "about.p2":
-            "My work has focused on the technical and strategic side of social media — from troubleshooting platform issues and maintaining page quality to improving reach, engagement, distribution and audience growth.",
-
-        "about.p3":
-            "Later, as a <strong>Manager at Desh Television</strong>, I led a team of 32 people and worked on rebuilding the organisation's digital presence.",
-
-        "about.p4":
-            "Today, I work as a consultant, helping content creators, public figures and campaigns with the technical and strategic side of their digital platforms.",
-
-        "about.info.location":
-            "Based in",
-
-        "about.info.experience":
-            "Experience",
-
-        "about.info.focus":
-            "Focus",
-
-        "about.info.focusValue":
-            "Digital Media & Growth",
-
-        "about.info.platforms":
-            "Platforms",
-
-        "about.info.leadership":
-            "Leadership",
-
-        "about.info.role":
-            "Current Role",
-
-        "about.info.roleValue":
-            "Digital Consultant",
-
-
-        "experience.label":
-            "02 — Experience",
-
-        "experience.title1":
-            "From trainee",
-
-        "experience.title2":
-            "to strategist.",
-
-
-        "jobs.somoy.position":
-            "Trainee → Department In-Charge",
-
-        "jobs.somoy.description":
-            "Started as a trainee and progressed through four promotions to become Department In-Charge. Worked deeply across Facebook, YouTube, Instagram, TikTok and other digital platforms.",
-
-        "jobs.somoy.tag1":
-            "4 Promotions",
-
-        "jobs.digitalMedia":
-            "Digital Media",
-
-
-        "jobs.desh.position":
-            "Manager",
-
-        "jobs.desh.description":
-            "Led a 32-member team responsible for digital media operations. Worked on improving the organisation's Facebook, YouTube, TikTok and broader social media performance.",
-
-        "jobs.management":
-            "Management",
-
-
-        "jobs.fancium.position":
-            "Consultant",
-
-        "jobs.fancium.description":
-            "Consulting on digital platforms, social media technology, audience growth and PR operations for content creators, public figures and political campaigns.",
-
-        "jobs.fancium.tag1":
-            "Digital Consulting",
-
-        "jobs.fancium.tag2":
-            "Technical Social Media",
-
-        "jobs.fancium.tag3":
-            "Digital PR",
-
-        "jobs.fancium.tag4":
-            "Audience Growth",
-
-        "jobs.consulting":
-            "Consulting",
-
-
-        "achievements.label":
-            "03 — Achievements",
-
-        "achievements.title1":
-            "Numbers tell",
-
-        "achievements.title2":
-            "the story.",
-
-
-        "achievements.youtube.title":
-            "YouTube Audience",
-
-        "achievements.youtube.text":
-            "Worked during the growth journey of Somoy TV's YouTube ecosystem.",
-
-
-        "achievements.facebook.title":
-            "Facebook Growth",
-
-        "achievements.facebook.text":
-            "Helped grow the Facebook community from approximately 12M to 18M during my tenure.",
-
-
-        "achievements.instagram.title":
-            "Instagram Views",
-
-        "achievements.instagram.text":
-            "One Instagram video reached approximately 178 million views.",
-
-
-        "achievements.tiktok.title":
-            "TikTok Followers",
-
-        "achievements.tiktok.text":
-            "Built a TikTok presence from the ground up to more than one million followers.",
-
-
-        "achievements.team.title":
-            "Team Members",
-
-        "achievements.team.text":
-            "Led a 32-member digital media team at Desh Television.",
-
-
-        "achievements.promotions.title":
-            "Promotions",
-
-        "achievements.promotions.text":
-            "Promoted four times in four years at Somoy TV.",
-
-
-        "work.label":
-            "04 — Selected Work",
-
-        "work.title1":
-            "Turning platforms",
-
-        "work.title2":
-            "into growth engines.",
-
-
-        "cases.somoy.text":
-            "Five years of hands-on experience managing large-scale digital media operations across Facebook, YouTube, Instagram, TikTok and other platforms.",
-
-
-        "cases.desh.text":
-            "Managed a 32-person team and worked on rebuilding the digital presence of the television network.",
-
-        "cases.desh.result":
-            "2M+ Audience Growth",
-
-
-        "cases.political.title":
-            "Political PR",
-
-        "cases.political.text":
-            "Worked on PR and technical digital operations for a successful Bangladesh parliamentary election campaign.",
-
-        "cases.political.result":
-            "2M Reach · 5 Months",
-
-
-        "cases.tiktok.title":
-            "TikTok Growth",
-
-        "cases.tiktok.text":
-            "Built and developed TikTok operations from the beginning, focusing on distribution, engagement and audience behaviour.",
-
-
-        "expertise.label":
-            "05 — Expertise",
-
-        "expertise.title1":
-            "Strategy,",
-
-        "expertise.title2":
-            "technology & growth.",
-
-
-        "skills.social":
-            "Social Media Strategy",
-
-        "skills.growth":
-            "Audience Growth",
-
-        "skills.pr":
-            "Digital PR",
-
-        "skills.web":
-            "Front-End Web Development",
-
-        "skills.cloudflare":
-            "Cloudflare & DNS",
-
-        "skills.content":
-            "Content Strategy",
-
-
-        "education.label":
-            "06 — Education",
-
-        "education.title1":
-            "Engineering brain.",
-
-        "education.title2":
-            "Media soul.",
-
-        "education.master":
-            "Master's Degree",
-
-        "education.masterText":
-            "Film, media, storytelling, communication and contemporary media ecosystems.",
-
-        "education.bachelor":
-            "B.Sc. Engineering",
-
-        "education.bachelorText":
-            "Computer science, software engineering, technology and technical problem solving.",
-
-
-        "cv.label":
-            "07 — Curriculum Vitae",
-
-        "cv.title":
-            "Want the complete story?",
-
-        "cv.text":
-            "Explore my complete professional background, experience, education and technical skills.",
-
-        "cv.view":
-            "View My CV",
-
-        "cv.download":
-            "Download CV",
-
-
-        "languages.label":
-            "08 — Languages",
-
-        "languages.title1":
-            "Communicate",
-
-        "languages.title2":
-            "without borders.",
-
-        "languages.bengali":
-            "Bengali",
-
-        "languages.native":
-            "Native",
-
-        "languages.professional":
-            "Professional",
-
-        "languages.learning":
-            "Learning",
-
-
-        "contact.label":
-            "09 — Contact",
-
-        "contact.title1":
-            "LET'S",
-
-        "contact.title2":
-            "BUILD.",
-
-
-        "footer.text":
-            "Digital Media · Technology · Growth"
-
+      page_title: "Arafat Dawan — Digital Media Strategist",
+      skip: "Skip to content",
+      brand_aria: "Arafat Dawan — home",
+      nav_aria: "Main navigation",
+      lang_aria: "Language",
+      menu_aria: "Open menu",
+      menu_close_aria: "Close menu",
+      nav_about: "About",
+      nav_experience: "Experience",
+      nav_work: "Work",
+      nav_expertise: "Expertise",
+      nav_education: "Education",
+      nav_contact: "Contact",
+      hero_available: "Available for digital projects",
+      hero_role: "Digital Media Strategist & Social Media Growth Specialist",
+      hero_intro: "I help media brands grow large, engaged audiences across YouTube, Facebook, Instagram and TikTok — with 5+ years of experience in digital media, content strategy and team leadership.",
+      hero_cta_work: "Explore My Work",
+      hero_cta_contact: "Contact Me",
+      location: "Madrid, Spain",
+      hero_years: "5+ years in digital media",
+      hero_team: "Led a 32-person team",
+      photo_alt: "Portrait of Arafat Dawan",
+      office_alt: "Arafat Dawan standing in a modern office",
+      office_caption: "In the office.",
+      team_alt: "Arafat Dawan with his digital media team on a rooftop",
+      team_caption: "With the digital media team.",
+      awards_alt: "Arafat Dawan standing in front of a display of YouTube Creator Awards",
+      awards_caption: "YouTube Creator Awards on display.",
+      event_alt: "Arafat Dawan at the Coke Studio Bangla event",
+      event_caption: "Covering Coke Studio Bangla at BASIS SoftExpo 2023.",
+      copenhagen_alt: "Arafat Dawan in front of the University of Copenhagen building",
+      copenhagen_caption: "University of Copenhagen.",
+      stat_youtube: "YouTube audience",
+      stat_facebook: "Facebook audience",
+      stat_instagram: "Instagram views",
+      stat_tiktok: "TikTok followers",
+      stat_team: "Team members led",
+      stat_promotions: "Promotions earned",
+      about_kicker: "About",
+      about_title: "Media meets technology.",
+      about_p1: "I am a digital media strategist based in Madrid, Spain, specialising in social media growth for media brands. Over 5+ years in digital media, I have built and led teams that grow audiences at scale across YouTube, Facebook, Instagram and TikTok.",
+      about_p2: "My work combines content strategy, audience insight and hands-on team leadership — from planning what to publish, to understanding why it performs, to building the team that delivers it every day.",
+      exp_kicker: "Experience",
+      exp_title: "Professional experience",
+      exp_intro: "From television newsrooms to digital consultancy, my career has centred on one thing: growing audiences with content people actually want to watch and share.",
+      job0_period: "Nov 2026 — Present",
+      job0_role: "Ayudante Dependiente · Madrid",
+      job0_b1: "Provide customer service and sales support in Spanish.",
+      job0_b2: "Support day-to-day retail operations and work closely with the team.",
+      job1_period: "2025 — Present",
+      job1_role: "Part-time Consultant",
+      job1_b1: "Advise on social media strategy and audience growth when the team faces issues or challenges.",
+      job1_b2: "Shape content strategy informed by audience behaviour and performance data.",
+      job1_b3: "Provide ad-hoc support for digital projects from planning through to delivery.",
+      job2_role: "Digital Media",
+      job2_b1: "Led digital content strategy for social platforms, focused on consistent audience growth.",
+      job2_b2: "Coordinated a content team to publish at pace while keeping quality high.",
+      job2_b3: "Used performance insight to refine formats, timing and platform priorities.",
+      job3_role: "Digital Media",
+      job3_b1: "Grew digital audiences across YouTube, Facebook, Instagram and TikTok.",
+      job3_b2: "Led a 32-person team responsible for day-to-day social media output.",
+      job3_b3: "Earned 4 promotions through sustained audience growth and team results.",
+      work_kicker: "Selected Work",
+      work_title: "Work that moved the numbers",
+      work_intro: "A snapshot of the audiences and results behind my experience.",
+      work1_tag: "25M+ YouTube · 18M+ Facebook",
+      work1_text: "Built and led the digital operation that grew Somoy TV's social audiences to 25M+ on YouTube and 18M+ on Facebook, with a 32-person team publishing every day.",
+      work2_tag: "178M Instagram views",
+      work2_text: "Directed social content strategy at Desh Television, contributing to 178M Instagram views through format-led, shareable video content.",
+      work3_tag: "Digital communications",
+      work3_title: "Political PR",
+      work3_text: "Planned and delivered digital public-relations content designed to reach, inform and engage large online audiences quickly and credibly.",
+      work4_tag: "1M+ followers",
+      work4_title: "TikTok Growth",
+      work4_text: "Grew a TikTok presence to 1M+ followers by adapting news and entertainment formats to the platform's short-form, trend-driven style.",
+      skills_kicker: "Expertise",
+      skills_title: "What I do best",
+      skills_intro: "The core skills behind the audience numbers.",
+      skill1_title: "Social Media Strategy",
+      skill1_text: "Platform-by-platform strategies that turn publishing into sustained, measurable growth.",
+      skill2_title: "Audience Growth",
+      skill2_text: "Building large, engaged followings across YouTube, Facebook, Instagram and TikTok.",
+      skill3_title: "Content Strategy",
+      skill3_text: "Formats, calendars and editorial planning shaped by what audiences actually watch and share.",
+      skill4_title: "Digital Marketing",
+      skill4_text: "Campaign thinking that connects content, distribution and audience insight.",
+      skill5_title: "Team Leadership",
+      skill5_text: "Leading a 32-person team to publish consistently, at pace and to a high standard.",
+      skill6_title: "Front-End Web Development",
+      skill6_text: "Building clean, fast, responsive websites with HTML, CSS and JavaScript.",
+      edu_kicker: "Education",
+      edu_title: "Education",
+      edu1_degree: "Master's in Film and Media",
+      edu2_degree: "B.Sc. in Computer Science & Engineering",
+      lang_kicker: "Languages",
+      lang_title: "Languages",
+      lang_bengali: "Bengali",
+      lang_english: "English",
+      lang_spanish: "Spanish",
+      lang_native: "Native",
+      lang_professional: "Professional",
+      lang_a2: "A2 level",
+      cv_title: "Curriculum Vitae",
+      cv_text: "Want the full picture? View or download my CV for a complete summary of my experience, achievements and skills.",
+      cv_view: "View CV",
+      cv_download: "Download CV",
+      contact_kicker: "Contact",
+      contact_title: "Let's talk",
+      contact_intro: "I am based in Madrid, Spain and available for digital projects. The fastest way to reach me is WhatsApp or email.",
+      contact_email_label: "Email",
+      contact_phone_label: "Phone",
+      contact_location_label: "Location",
+      contact_whatsapp: "Message me on WhatsApp",
+      contact_email_btn: "Send me an email",
+      footer_role: "Digital Media Strategist",
+      footer_rights: "All rights reserved."
     },
-
-
-    /* =====================================================
-       SPANISH
-    ====================================================== */
-
     es: {
-
-        "nav.about": "Sobre mí",
-
-        "nav.experience": "Experiencia",
-
-        "nav.work": "Proyectos",
-
-        "nav.expertise": "Especialidad",
-
-        "nav.education": "Educación",
-
-        "nav.contact": "Hablemos",
-
-
-        "hero.location":
-            "Madrid, España · Disponible para proyectos digitales",
-
-        "hero.title1":
-            "CREO",
-
-        "hero.title2":
-            "AUDIENCIAS",
-
-        "hero.title3":
-            "DIGITALES.",
-
-        "hero.description":
-            "<strong>Arafat Dawan</strong> es estratega de medios digitales, especialista en crecimiento de redes sociales y narrador impulsado por la tecnología, con más de 5 años de experiencia haciendo crecer audiencias, liderando equipos digitales y desarrollando ecosistemas de medios de alto impacto.",
-
-        "hero.buttonWork":
-            "Ver mi trabajo",
-
-        "hero.buttonContact":
-            "Contactar",
-
-        "hero.scroll":
-            "Desplázate para explorar ↓",
-
-
-        "stats.youtube":
-            "Audiencia en YouTube",
-
-        "stats.facebook":
-            "Audiencia en Facebook",
-
-        "stats.instagram":
-            "Visualizaciones de un vídeo de Instagram",
-
-        "stats.experience":
-            "Años en medios digitales",
-
-
-        "about.label":
-            "01 — Sobre mí",
-
-        "about.title1":
-            "Medios y",
-
-        "about.title2":
-            "tecnología.",
-
-        "about.p1":
-            "Comencé mi trayectoria profesional en <strong>Somoy TV en 2021</strong> como trainee. Durante los cuatro años siguientes recibí cuatro ascensos hasta convertirme en responsable del departamento.",
-
-        "about.p2":
-            "Mi trabajo se ha centrado en el lado técnico y estratégico de las redes sociales: solucionar problemas de plataformas, mantener la calidad de las páginas y mejorar el alcance, la interacción, la distribución y el crecimiento de las audiencias.",
-
-        "about.p3":
-            "Más tarde, como <strong>Manager en Desh Television</strong>, dirigí un equipo de 32 personas y trabajé en la reconstrucción de la presencia digital de la organización.",
-
-        "about.p4":
-            "Actualmente trabajo como consultor, ayudando a creadores de contenido, figuras públicas y campañas con la parte técnica y estratégica de sus plataformas digitales.",
-
-        "about.info.location":
-            "Ubicación",
-
-        "about.info.experience":
-            "Experiencia",
-
-        "about.info.focus":
-            "Enfoque",
-
-        "about.info.focusValue":
-            "Medios Digitales y Crecimiento",
-
-        "about.info.platforms":
-            "Plataformas",
-
-        "about.info.leadership":
-            "Liderazgo",
-
-        "about.info.role":
-            "Rol actual",
-
-        "about.info.roleValue":
-            "Consultor Digital",
-
-
-        "experience.label":
-            "02 — Experiencia",
-
-        "experience.title1":
-            "De trainee",
-
-        "experience.title2":
-            "a estratega.",
-
-
-        "jobs.somoy.position":
-            "Trainee → Responsable de Departamento",
-
-        "jobs.somoy.description":
-            "Comencé como trainee y progresé mediante cuatro ascensos hasta convertirme en responsable del departamento. Trabajé profundamente con Facebook, YouTube, Instagram, TikTok y otras plataformas digitales.",
-
-        "jobs.somoy.tag1":
-            "4 Ascensos",
-
-        "jobs.digitalMedia":
-            "Medios Digitales",
-
-
-        "jobs.desh.position":
-            "Manager",
-
-        "jobs.desh.description":
-            "Lideré un equipo de 32 personas responsable de las operaciones de medios digitales. Trabajé en la mejora del rendimiento de Facebook, YouTube, TikTok y otras redes sociales de la organización.",
-
-        "jobs.management":
-            "Gestión",
-
-
-        "jobs.fancium.position":
-            "Consultor",
-
-        "jobs.fancium.description":
-            "Consultoría en plataformas digitales, tecnología para redes sociales, crecimiento de audiencias y operaciones de relaciones públicas para creadores, figuras públicas y campañas políticas.",
-
-        "jobs.fancium.tag1":
-            "Consultoría Digital",
-
-        "jobs.fancium.tag2":
-            "Redes Sociales Técnicas",
-
-        "jobs.fancium.tag3":
-            "PR Digital",
-
-        "jobs.fancium.tag4":
-            "Crecimiento de Audiencia",
-
-        "jobs.consulting":
-            "Consultoría",
-
-
-        "achievements.label":
-            "03 — Logros",
-
-        "achievements.title1":
-            "Los números",
-
-        "achievements.title2":
-            "cuentan la historia.",
-
-
-        "achievements.youtube.title":
-            "Audiencia en YouTube",
-
-        "achievements.youtube.text":
-            "Participé en el crecimiento del ecosistema de YouTube de Somoy TV.",
-
-
-        "achievements.facebook.title":
-            "Crecimiento en Facebook",
-
-        "achievements.facebook.text":
-            "Contribuí al crecimiento de la comunidad de Facebook de aproximadamente 12M a 18M durante mi etapa.",
-
-
-        "achievements.instagram.title":
-            "Visualizaciones en Instagram",
-
-        "achievements.instagram.text":
-            "Uno de los vídeos de Instagram alcanzó aproximadamente 178 millones de visualizaciones.",
-
-
-        "achievements.tiktok.title":
-            "Seguidores en TikTok",
-
-        "achievements.tiktok.text":
-            "Desarrollé una presencia en TikTok desde cero hasta superar un millón de seguidores.",
-
-
-        "achievements.team.title":
-            "Miembros del equipo",
-
-        "achievements.team.text":
-            "Lideré un equipo de 32 personas en medios digitales en Desh Television.",
-
-
-        "achievements.promotions.title":
-            "Ascensos",
-
-        "achievements.promotions.text":
-            "Recibí cuatro ascensos durante cuatro años en Somoy TV.",
-
-
-        "work.label":
-            "04 — Proyectos seleccionados",
-
-        "work.title1":
-            "Convertir plataformas",
-
-        "work.title2":
-            "en motores de crecimiento.",
-
-
-        "cases.somoy.text":
-            "Cinco años de experiencia práctica gestionando operaciones de medios digitales a gran escala en Facebook, YouTube, Instagram, TikTok y otras plataformas.",
-
-
-        "cases.desh.text":
-            "Gestioné un equipo de 32 personas y trabajé en la reconstrucción de la presencia digital de la cadena de televisión.",
-
-        "cases.desh.result":
-            "2M+ de crecimiento de audiencia",
-
-
-        "cases.political.title":
-            "PR Político",
-
-        "cases.political.text":
-            "Trabajé en las relaciones públicas y en las operaciones digitales técnicas de una campaña parlamentaria exitosa en Bangladesh.",
-
-        "cases.political.result":
-            "2M de alcance · 5 meses",
-
-
-        "cases.tiktok.title":
-            "Crecimiento en TikTok",
-
-        "cases.tiktok.text":
-            "Desarrollé operaciones de TikTok desde el principio, centrándome en distribución, interacción y comportamiento de la audiencia.",
-
-
-        "expertise.label":
-            "05 — Especialidad",
-
-        "expertise.title1":
-            "Estrategia,",
-
-        "expertise.title2":
-            "tecnología y crecimiento.",
-
-
-        "skills.social":
-            "Estrategia de Redes Sociales",
-
-        "skills.growth":
-            "Crecimiento de Audiencia",
-
-        "skills.pr":
-            "PR Digital",
-
-        "skills.web":
-            "Desarrollo Web Front-End",
-
-        "skills.cloudflare":
-            "Cloudflare y DNS",
-
-        "skills.content":
-            "Estrategia de Contenidos",
-
-
-        "education.label":
-            "06 — Educación",
-
-        "education.title1":
-            "Mente de ingeniero.",
-
-        "education.title2":
-            "Alma de creador.",
-
-        "education.master":
-            "Máster",
-
-        "education.masterText":
-            "Cine, medios, narrativa, comunicación y ecosistemas contemporáneos de medios.",
-
-        "education.bachelor":
-            "Ingeniería B.Sc.",
-
-        "education.bachelorText":
-            "Informática, ingeniería de software, tecnología y resolución técnica de problemas.",
-
-
-        "cv.label":
-            "07 — Currículum",
-
-        "cv.title":
-            "¿Quieres conocer toda la historia?",
-
-        "cv.text":
-            "Consulta mi trayectoria profesional completa, experiencia, educación y habilidades técnicas.",
-
-        "cv.view":
-            "Ver mi CV",
-
-        "cv.download":
-            "Descargar CV",
-
-
-        "languages.label":
-            "08 — Idiomas",
-
-        "languages.title1":
-            "Comunicar",
-
-        "languages.title2":
-            "sin fronteras.",
-
-        "languages.bengali":
-            "Bengalí",
-
-        "languages.native":
-            "Nativo",
-
-        "languages.professional":
-            "Profesional",
-
-        "languages.learning":
-            "En aprendizaje",
-
-
-        "contact.label":
-            "09 — Contacto",
-
-        "contact.title1":
-            "VAMOS A",
-
-        "contact.title2":
-            "CREAR.",
-
-
-        "footer.text":
-            "Medios Digitales · Tecnología · Crecimiento"
-
+      page_title: "Arafat Dawan — Estratega de Medios Digitales",
+      skip: "Saltar al contenido",
+      brand_aria: "Arafat Dawan — inicio",
+      nav_aria: "Navegación principal",
+      lang_aria: "Idioma",
+      menu_aria: "Abrir menú",
+      menu_close_aria: "Cerrar menú",
+      nav_about: "Sobre mí",
+      nav_experience: "Experiencia",
+      nav_work: "Trabajo",
+      nav_expertise: "Especialidades",
+      nav_education: "Formación",
+      nav_contact: "Contacto",
+      hero_available: "Disponible para proyectos digitales",
+      hero_role: "Estratega de Medios Digitales y Especialista en Crecimiento en Redes Sociales",
+      hero_intro: "Ayudo a marcas de medios a hacer crecer audiencias grandes y comprometidas en YouTube, Facebook, Instagram y TikTok, con más de 5 años de experiencia en medios digitales, estrategia de contenidos y liderazgo de equipos.",
+      hero_cta_work: "Ver mi trabajo",
+      hero_cta_contact: "Contáctame",
+      location: "Madrid, España",
+      hero_years: "Más de 5 años en medios digitales",
+      hero_team: "Lideré un equipo de 32 personas",
+      photo_alt: "Retrato de Arafat Dawan",
+      office_alt: "Arafat Dawan de pie en una oficina moderna",
+      office_caption: "En la oficina.",
+      team_alt: "Arafat Dawan con su equipo de medios digitales en una azotea",
+      team_caption: "Con el equipo de medios digitales.",
+      awards_alt: "Arafat Dawan frente a una vitrina con premios de creador de YouTube",
+      awards_caption: "Premios de creador de YouTube en exhibición.",
+      event_alt: "Arafat Dawan en el evento Coke Studio Bangla",
+      event_caption: "Cubriendo Coke Studio Bangla en BASIS SoftExpo 2023.",
+      copenhagen_alt: "Arafat Dawan frente al edificio de la Universidad de Copenhague",
+      copenhagen_caption: "Universidad de Copenhague.",
+      stat_youtube: "Audiencia en YouTube",
+      stat_facebook: "Audiencia en Facebook",
+      stat_instagram: "Visualizaciones en Instagram",
+      stat_tiktok: "Seguidores en TikTok",
+      stat_team: "Personas en el equipo liderado",
+      stat_promotions: "Ascensos obtenidos",
+      about_kicker: "Sobre mí",
+      about_title: "Los medios se encuentran con la tecnología.",
+      about_p1: "Soy un estratega de medios digitales con base en Madrid, España, especializado en el crecimiento en redes sociales para marcas de medios. Durante más de 5 años en medios digitales, he creado y liderado equipos que hacen crecer audiencias a gran escala en YouTube, Facebook, Instagram y TikTok.",
+      about_p2: "Mi trabajo combina estrategia de contenidos, conocimiento de la audiencia y liderazgo práctico de equipos: desde planificar qué publicar, hasta entender por qué funciona, y construir el equipo que lo hace realidad cada día.",
+      exp_kicker: "Experiencia",
+      exp_title: "Experiencia profesional",
+      exp_intro: "De las redacciones de televisión a la consultoría digital, mi carrera se ha centrado en una cosa: hacer crecer audiencias con contenidos que la gente realmente quiere ver y compartir.",
+      job0_period: "Nov 2026 — Actualidad",
+      job0_role: "Ayudante Dependiente · Madrid",
+      job0_b1: "Atención al cliente y apoyo en ventas en español.",
+      job0_b2: "Apoyo en la operativa diaria del comercio y trabajo en equipo.",
+      job1_period: "2025 — Actualidad",
+      job1_role: "Consultor a tiempo parcial",
+      job1_b1: "Asesoramiento en estrategia de redes sociales y crecimiento de audiencias cuando el equipo se enfrenta a problemas o retos.",
+      job1_b2: "Definición de estrategias de contenido basadas en el comportamiento de la audiencia y los datos de rendimiento.",
+      job1_b3: "Apoyo puntual en proyectos digitales, desde la planificación hasta la entrega.",
+      job2_role: "Medios Digitales",
+      job2_b1: "Lideré la estrategia de contenidos digitales para redes sociales, centrada en un crecimiento constante de la audiencia.",
+      job2_b2: "Coordiné un equipo de contenidos para publicar con ritmo y manteniendo una alta calidad.",
+      job2_b3: "Utilicé el análisis de rendimiento para mejorar formatos, horarios y prioridades por plataforma.",
+      job3_role: "Medios Digitales",
+      job3_b1: "Hice crecer las audiencias digitales en YouTube, Facebook, Instagram y TikTok.",
+      job3_b2: "Lideré un equipo de 32 personas responsable de la publicación diaria en redes sociales.",
+      job3_b3: "Obtuve 4 ascensos gracias al crecimiento sostenido de la audiencia y a los resultados del equipo.",
+      work_kicker: "Trabajo destacado",
+      work_title: "Trabajo que movió las cifras",
+      work_intro: "Un resumen de las audiencias y los resultados detrás de mi experiencia.",
+      work1_tag: "25M+ en YouTube · 18M+ en Facebook",
+      work1_text: "Creé y lideré la operación digital que hizo crecer las audiencias sociales de Somoy TV hasta 25M+ en YouTube y 18M+ en Facebook, con un equipo de 32 personas publicando cada día.",
+      work2_tag: "178M de visualizaciones en Instagram",
+      work2_text: "Dirigí la estrategia de contenidos sociales en Desh Television, contribuyendo a 178M de visualizaciones en Instagram con vídeos pensados para compartirse.",
+      work3_tag: "Comunicación digital",
+      work3_title: "Relaciones públicas políticas",
+      work3_text: "Planifiqué y produje contenidos digitales de relaciones públicas diseñados para llegar, informar y conectar con grandes audiencias en línea de forma rápida y creíble.",
+      work4_tag: "1M+ de seguidores",
+      work4_title: "Crecimiento en TikTok",
+      work4_text: "Hice crecer una presencia en TikTok hasta 1M+ de seguidores adaptando formatos de noticias y entretenimiento al estilo breve y basado en tendencias de la plataforma.",
+      skills_kicker: "Especialidades",
+      skills_title: "Lo que mejor hago",
+      skills_intro: "Las habilidades clave detrás de las cifras de audiencia.",
+      skill1_title: "Estrategia en Redes Sociales",
+      skill1_text: "Estrategias plataforma a plataforma que convierten la publicación en un crecimiento sostenido y medible.",
+      skill2_title: "Crecimiento de Audiencias",
+      skill2_text: "Creación de comunidades grandes y comprometidas en YouTube, Facebook, Instagram y TikTok.",
+      skill3_title: "Estrategia de Contenidos",
+      skill3_text: "Formatos, calendarios y planificación editorial basados en lo que la audiencia realmente ve y comparte.",
+      skill4_title: "Marketing Digital",
+      skill4_text: "Visión de campaña que conecta contenidos, distribución y conocimiento de la audiencia.",
+      skill5_title: "Liderazgo de Equipos",
+      skill5_text: "Liderar un equipo de 32 personas para publicar con constancia, ritmo y un alto nivel de calidad.",
+      skill6_title: "Desarrollo Web Front-End",
+      skill6_text: "Creación de sitios web limpios, rápidos y adaptables con HTML, CSS y JavaScript.",
+      edu_kicker: "Formación",
+      edu_title: "Formación académica",
+      edu1_degree: "Máster en Cine y Medios",
+      edu2_degree: "Grado en Informática e Ingeniería",
+      lang_kicker: "Idiomas",
+      lang_title: "Idiomas",
+      lang_bengali: "Bengalí",
+      lang_english: "Inglés",
+      lang_spanish: "Español",
+      lang_native: "Nativo",
+      lang_professional: "Profesional",
+      lang_a2: "nivel A2",
+      cv_title: "Currículum",
+      cv_text: "¿Quieres ver el panorama completo? Consulta o descarga mi currículum para ver un resumen completo de mi experiencia, logros y habilidades.",
+      cv_view: "Ver currículum",
+      cv_download: "Descargar currículum",
+      contact_kicker: "Contacto",
+      contact_title: "Hablemos",
+      contact_intro: "Tengo mi base en Madrid, España, y estoy disponible para proyectos digitales. La forma más rápida de contactarme es por WhatsApp o correo electrónico.",
+      contact_email_label: "Correo electrónico",
+      contact_phone_label: "Teléfono",
+      contact_location_label: "Ubicación",
+      contact_whatsapp: "Escríbeme por WhatsApp",
+      contact_email_btn: "Envíame un correo",
+      footer_role: "Estratega de Medios Digitales",
+      footer_rights: "Todos los derechos reservados."
     }
+  };
 
-};
+  var currentLang = "en";
+  var menuBtn = document.getElementById("menuBtn");
+  var navLinks = document.getElementById("navLinks");
 
+  function setMenu(open){
+    navLinks.classList.toggle("open", open);
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    menuBtn.setAttribute("aria-label", translations[currentLang][open ? "menu_close_aria" : "menu_aria"]);
+  }
 
-/* =========================================================
-   LANGUAGE SWITCHER
-========================================================= */
-
-const languageButtons =
-    document.querySelectorAll(".lang-btn");
-
-
-const translatableElements =
-    document.querySelectorAll("[data-i18n]");
-
-
-function setLanguage(language) {
-
-
-    /* Change text */
-
-    translatableElements.forEach(element => {
-
-
-        const key =
-            element.getAttribute("data-i18n");
-
-
-        const translation =
-            translations[language][key];
-
-
-        if(translation) {
-
-            element.innerHTML = translation;
-
-        }
-
-    });
-
-
-    /* Change active button */
-
-    languageButtons.forEach(button => {
-
-        button.classList.toggle(
-            "active",
-            button.dataset.lang === language
-        );
-
-    });
-
-
-    /* HTML language */
-
-    document.documentElement.lang =
-        language;
-
-
-    /* Remember language */
-
-    localStorage.setItem(
-        "portfolio-language",
-        language
-    );
-
-
-    /* Update title */
-
-    if(language === "es") {
-
-        document.title =
-            "Arafat Dawan — Estratega de Medios Digitales";
-
-    } else {
-
-        document.title =
-            "Arafat Dawan — Digital Media Strategist";
-
+  function applyLanguage(lang){
+    if (!translations[lang]) lang = "en";
+    currentLang = lang;
+    var dict = translations[lang];
+    document.documentElement.lang = lang;
+    document.title = dict.page_title;
+    var nodes = document.querySelectorAll("[data-i18n]");
+    for (var i = 0; i < nodes.length; i++){
+      var key = nodes[i].getAttribute("data-i18n");
+      if (dict[key] !== undefined) nodes[i].textContent = dict[key];
     }
-
-}
-
-
-/* =========================================================
-   LANGUAGE BUTTON EVENTS
-========================================================= */
-
-languageButtons.forEach(button => {
-
-    button.addEventListener(
-        "click",
-        function() {
-
-            setLanguage(
-                this.dataset.lang
-            );
-
-        }
-    );
-
-});
-
-
-/* =========================================================
-   LOAD SAVED LANGUAGE
-========================================================= */
-
-const savedLanguage =
-    localStorage.getItem(
-        "portfolio-language"
-    );
-
-
-if(savedLanguage) {
-
-    setLanguage(savedLanguage);
-
-} else {
-
-    setLanguage("en");
-
-}
-
-
-/* =========================================================
-   NAVBAR SCROLL
-========================================================= */
-
-const navbar =
-    document.getElementById("navbar");
-
-
-window.addEventListener(
-    "scroll",
-    function() {
-
-        if(window.scrollY > 40) {
-
-            navbar.classList.add("scrolled");
-
-        } else {
-
-            navbar.classList.remove("scrolled");
-
-        }
-
+    var ariaNodes = document.querySelectorAll("[data-i18n-aria]");
+    for (var j = 0; j < ariaNodes.length; j++){
+      var aKey = ariaNodes[j].getAttribute("data-i18n-aria");
+      if (dict[aKey] !== undefined) ariaNodes[j].setAttribute("aria-label", dict[aKey]);
     }
-);
-
-
-/* =========================================================
-   MOBILE MENU
-========================================================= */
-
-const menuBtn =
-    document.getElementById("menuBtn");
-
-
-const navLinks =
-    document.getElementById("navLinks");
-
-
-menuBtn.addEventListener(
-    "click",
-    function() {
-
-        navLinks.classList.toggle(
-            "active"
-        );
-
+    var altNodes = document.querySelectorAll("[data-i18n-alt]");
+    for (var k = 0; k < altNodes.length; k++){
+      var altKey = altNodes[k].getAttribute("data-i18n-alt");
+      if (dict[altKey] !== undefined) altNodes[k].setAttribute("alt", dict[altKey]);
     }
-);
-
-
-/* Close mobile menu */
-
-document
-    .querySelectorAll(".nav-links a")
-    .forEach(link => {
-
-        link.addEventListener(
-            "click",
-            function() {
-
-                navLinks.classList.remove(
-                    "active"
-                );
-
-            }
-        );
-
-    });
-
-
-/* =========================================================
-   CUSTOM CURSOR
-========================================================= */
-
-const cursor =
-    document.querySelector(".cursor");
-
-
-document.addEventListener(
-    "mousemove",
-    function(e) {
-
-        cursor.style.left =
-            e.clientX + "px";
-
-        cursor.style.top =
-            e.clientY + "px";
-
-    }
-);
-
-
-/* =========================================================
-   SCROLL REVEAL
-========================================================= */
-
-const revealObserver =
-    new IntersectionObserver(
-
-        entries => {
-
-            entries.forEach(entry => {
-
-                if(entry.isIntersecting) {
-
-                    entry.target.classList.add(
-                        "active"
-                    );
-
-                }
-
-            });
-
-        },
-
-        {
-            threshold: .12
-        }
-
-    );
-
-
-document
-    .querySelectorAll(".reveal")
-    .forEach(element => {
-
-        revealObserver.observe(element);
-
-    });
-
-
-/* =========================================================
-   SKILL BARS
-========================================================= */
-
-const skillObserver =
-    new IntersectionObserver(
-
-        entries => {
-
-            entries.forEach(entry => {
-
-
-                if(!entry.isIntersecting) {
-
-                    return;
-
-                }
-
-
-                const progress =
-                    entry.target.querySelector(
-                        ".skill-progress"
-                    );
-
-
-                if(progress) {
-
-                    progress.style.width =
-                        progress.dataset.width;
-
-                }
-
-
-                skillObserver.unobserve(
-                    entry.target
-                );
-
-            });
-
-        },
-
-        {
-            threshold: .3
-        }
-
-    );
-
-
-document
-    .querySelectorAll(".skill")
-    .forEach(skill => {
-
-        skillObserver.observe(skill);
-
-    });
-
-
-/* =========================================================
-   BUTTON MAGNETIC EFFECT
-========================================================= */
-
-document
-    .querySelectorAll(".btn, .social")
-    .forEach(element => {
-
-
-        element.addEventListener(
-            "mousemove",
-            function(e) {
-
-
-                const rect =
-                    this.getBoundingClientRect();
-
-
-                const x =
-                    e.clientX -
-                    rect.left -
-                    rect.width / 2;
-
-
-                const y =
-                    e.clientY -
-                    rect.top -
-                    rect.height / 2;
-
-
-                this.style.transform =
-                    `translate(${x * .12}px, ${y * .12}px)`;
-
-            }
-        );
-
-
-        element.addEventListener(
-            "mouseleave",
-            function() {
-
-                this.style.transform = "";
-
-            }
-        );
-
-
-    });
-
-
-/* =========================================================
-   CURRENT YEAR
-========================================================= */
-
-document.getElementById("year").textContent =
-    new Date().getFullYear();
-
+    document.getElementById("btnEn").setAttribute("aria-pressed", lang === "en" ? "true" : "false");
+    document.getElementById("btnEs").setAttribute("aria-pressed", lang === "es" ? "true" : "false");
+    setMenu(navLinks.classList.contains("open"));
+    try { localStorage.setItem("arafatdawan-lang", lang); } catch (e) {}
+  }
+
+  document.getElementById("btnEn").addEventListener("click", function(){ applyLanguage("en"); });
+  document.getElementById("btnEs").addEventListener("click", function(){ applyLanguage("es"); });
+  menuBtn.addEventListener("click", function(){
+    setMenu(!navLinks.classList.contains("open"));
+  });
+  navLinks.addEventListener("click", function(e){
+    if (e.target.tagName === "A") setMenu(false);
+  });
+
+  var saved = null;
+  try { saved = localStorage.getItem("arafatdawan-lang"); } catch (e) {}
+  if (saved === "es" || saved === "en") applyLanguage(saved);
+})();
 </script>
-
-
 </body>
 </html>
